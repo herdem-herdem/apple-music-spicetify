@@ -1,0 +1,2924 @@
+:root {
+  --mel-i-play: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22black%22 d=%22M7.5 5.2v13.6c0 .9 1 1.45 1.75.97l10.6-6.8a1.15 1.15 0 0 0 0-1.94L9.25 4.23C8.5 3.75 7.5 4.3 7.5 5.2z%22/%3E%3C/svg%3E");
+  --mel-i-pause: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Crect fill=%22black%22 x=%226%22 y=%224.5%22 width=%224.2%22 height=%2215%22 rx=%221.3%22/%3E%3Crect fill=%22black%22 x=%2213.8%22 y=%224.5%22 width=%224.2%22 height=%2215%22 rx=%221.3%22/%3E%3C/svg%3E");
+  --mel-i-next: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22black%22 d=%22M1.6 7v10c0 .75.83 1.2 1.46.79L11.2 13v4c0 .75.83 1.2 1.46.79l8.6-5.05a.95.95 0 0 0 0-1.6l-8.6-5.04c-.63-.4-1.46.05-1.46.8v4L3.06 6.2C2.43 5.8 1.6 6.25 1.6 7z%22/%3E%3C/svg%3E");
+  --mel-i-prev: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg transform=%22matrix%28-1 0 0 1 24 0%29%22%3E%3Cpath fill=%22black%22 d=%22M1.6 7v10c0 .75.83 1.2 1.46.79L11.2 13v4c0 .75.83 1.2 1.46.79l8.6-5.05a.95.95 0 0 0 0-1.6l-8.6-5.04c-.63-.4-1.46.05-1.46.8v4L3.06 6.2C2.43 5.8 1.6 6.25 1.6 7z%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-shuffle: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M3 7.5h2.8c2 0 3.2.9 4.3 2.6l2.4 3.8c1.1 1.7 2.3 2.6 4.3 2.6H20%22/%3E%3Cpath d=%22M3 16.5h2.8c1.3 0 2.3-.4 3.1-1.2%22/%3E%3Cpath d=%22M13.6 8.7c.8-.8 1.8-1.2 3.1-1.2H20%22/%3E%3Cpath d=%22M17.6 5 20.1 7.5 17.6 10%22/%3E%3Cpath d=%22M17.6 14 20.1 16.5 17.6 19%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-repeat: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M4 12V9.8A2.8 2.8 0 0 1 6.8 7H19.5%22/%3E%3Cpath d=%22M17 4.5 19.5 7 17 9.5%22/%3E%3Cpath d=%22M20 12v2.2a2.8 2.8 0 0 1-2.8 2.8H4.5%22/%3E%3Cpath d=%22M7 19.5 4.5 17 7 14.5%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-repeat1: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M4 12V9.8A2.8 2.8 0 0 1 6.8 7H19.5%22/%3E%3Cpath d=%22M17 4.5 19.5 7 17 9.5%22/%3E%3Cpath d=%22M20 12v2.2a2.8 2.8 0 0 1-2.8 2.8H4.5%22/%3E%3Cpath d=%22M7 19.5 4.5 17 7 14.5%22/%3E%3C/g%3E%3Cpath fill=%22black%22 d=%22M11.4 9.6h1.5v4.9h-1.4v-3.3l-.9.5-.5-1.1z%22/%3E%3C/svg%3E");
+  --mel-i-heart: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22 d=%22M12 20.2c-.3 0-.6-.1-.8-.3C7.6 17.2 3.6 13.8 3.6 9.6c0-2.7 2-4.7 4.6-4.7 1.6 0 2.9.8 3.8 2 .9-1.2 2.2-2 3.8-2 2.6 0 4.6 2 4.6 4.7 0 4.2-4 7.6-7.6 10.3-.2.2-.5.3-.8.3z%22/%3E%3C/svg%3E");
+  --mel-i-heartfill: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22black%22 d=%22M12 20.2c-.3 0-.6-.1-.8-.3C7.6 17.2 3.6 13.8 3.6 9.6c0-2.7 2-4.7 4.6-4.7 1.6 0 2.9.8 3.8 2 .9-1.2 2.2-2 3.8-2 2.6 0 4.6 2 4.6 4.7 0 4.2-4 7.6-7.6 10.3-.2.2-.5.3-.8.3z%22/%3E%3C/svg%3E");
+  --mel-i-lyrics: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M6 4.5h12a2.5 2.5 0 0 1 2.5 2.5v7.5a2.5 2.5 0 0 1-2.5 2.5h-5.5l-4.2 3.2c-.4.3-.8 0-.8-.4V17H6a2.5 2.5 0 0 1-2.5-2.5V7A2.5 2.5 0 0 1 6 4.5z%22/%3E%3C/g%3E%3Cpath fill=%22black%22 d=%22M8.2 8.6h2.4v2.3c0 1.4-.7 2.3-2 2.6l-.3-.8c.6-.2 1-.6 1-1.2H8.2zM13.4 8.6h2.4v2.3c0 1.4-.7 2.3-2 2.6l-.3-.8c.6-.2 1-.6 1-1.2h-1.1z%22/%3E%3C/svg%3E");
+  --mel-i-queue: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M9 6.5h11.5%22/%3E%3Cpath d=%22M9 12h11.5%22/%3E%3Cpath d=%22M9 17.5h11.5%22/%3E%3C/g%3E%3Ccircle fill=%22black%22 cx=%224.6%22 cy=%226.5%22 r=%221.4%22/%3E%3Ccircle fill=%22black%22 cx=%224.6%22 cy=%2212%22 r=%221.4%22/%3E%3Ccircle fill=%22black%22 cx=%224.6%22 cy=%2217.5%22 r=%221.4%22/%3E%3C/svg%3E");
+  --mel-i-vollo: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22black%22 d=%22M3.5 9.6c0-.5.4-.9.9-.9h2.8l4.2-3.6c.6-.5 1.5-.1 1.5.7v12.4c0 .8-.9 1.2-1.5.7l-4.2-3.6H4.4c-.5 0-.9-.4-.9-.9z%22/%3E%3Cpath stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22 d=%22M15.6 9.4a3.8 3.8 0 0 1 0 5.2%22/%3E%3C/svg%3E");
+  --mel-i-volhi: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22black%22 d=%22M3.5 9.6c0-.5.4-.9.9-.9h2.8l4.2-3.6c.6-.5 1.5-.1 1.5.7v12.4c0 .8-.9 1.2-1.5.7l-4.2-3.6H4.4c-.5 0-.9-.4-.9-.9z%22/%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M15.6 9.4a3.8 3.8 0 0 1 0 5.2%22/%3E%3Cpath d=%22M18.3 6.8a7.6 7.6 0 0 1 0 10.4%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-volmute: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22black%22 d=%22M3.5 9.6c0-.5.4-.9.9-.9h2.8l4.2-3.6c.6-.5 1.5-.1 1.5.7v12.4c0 .8-.9 1.2-1.5.7l-4.2-3.6H4.4c-.5 0-.9-.4-.9-.9z%22/%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M16 9.5l5 5%22/%3E%3Cpath d=%22M21 9.5l-5 5%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-devices: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Crect x=%226%22 y=%223%22 width=%2212%22 height=%2218%22 rx=%222.6%22/%3E%3C/g%3E%3Ccircle fill=%22black%22 cx=%2212%22 cy=%2214.6%22 r=%222.7%22/%3E%3Ccircle fill=%22black%22 cx=%2212%22 cy=%227.4%22 r=%221.1%22/%3E%3C/svg%3E");
+  --mel-i-search: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Ccircle cx=%2210.5%22 cy=%2210.5%22 r=%226%22/%3E%3Cpath d=%22M15 15l5 5%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-more: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle fill=%22black%22 cx=%225.5%22 cy=%2212%22 r=%221.7%22/%3E%3Ccircle fill=%22black%22 cx=%2212%22 cy=%2212%22 r=%221.7%22/%3E%3Ccircle fill=%22black%22 cx=%2218.5%22 cy=%2212%22 r=%221.7%22/%3E%3C/svg%3E");
+  --mel-i-chevron: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22 d=%22M9 5.5 15.5 12 9 18.5%22/%3E%3C/svg%3E");
+}
+/* =====================================================================
+   Melodia — Apple Music masaüstü düzenine yakın bir Spicetify teması
+   Tüm CSS ve simgeler bu tema için özgün olarak çizildi.
+   Marka logosu, SF Symbols dosyası veya yazı tipi dosyası içermez;
+   yazı tipi olarak işletim sisteminin kendi yazı tipi kullanılır.
+   ===================================================================== */
+
+/* ---------- 1. Değişkenler ---------- */
+:root {
+  --mel-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI Variable Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --mel-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --mel-accent: var(--spice-button);
+  --mel-accent-rgb: var(--spice-rgb-button);
+  --mel-glass: saturate(180%) blur(30px);
+  --mel-hair: rgba(var(--spice-rgb-text), 0.09);
+  --mel-hair-strong: rgba(var(--spice-rgb-text), 0.14);
+  --mel-hover: rgba(var(--spice-rgb-text), 0.06);
+  --mel-press: rgba(var(--spice-rgb-text), 0.1);
+  --mel-zebra: rgba(var(--spice-rgb-text), 0.03);
+  --mel-r-xs: 4px;
+  --mel-r-sm: 6px;
+  --mel-r: 8px;
+  --mel-r-lg: 12px;
+  --mel-icon: rgba(var(--spice-rgb-text), 0.72);
+  --mel-player-h: 56px;
+  --mel-menu-hl: #0a84ff;
+  --mel-cover: none;
+  --mel-txt-play: "Play";
+  --mel-txt-shuffle: "Shuffle";
+}
+
+/* Spotify'ın Encore renk belirteçlerini temaya bağla (yeşili kaldırır) */
+:root,
+.encore-dark-theme,
+.encore-dark-theme .encore-base-set,
+.encore-light-theme,
+.encore-light-theme .encore-base-set,
+.encore-base-set {
+  --background-base: var(--spice-main) !important;
+  --background-highlight: var(--mel-hover) !important;
+  --background-press: var(--mel-press) !important;
+  --background-elevated-base: var(--spice-main-elevated) !important;
+  --background-elevated-highlight: var(--spice-highlight-elevated) !important;
+  --background-elevated-press: var(--spice-highlight-elevated) !important;
+  --background-tinted-base: rgba(var(--spice-rgb-text), 0.07) !important;
+  --background-tinted-highlight: rgba(var(--spice-rgb-text), 0.1) !important;
+  --background-tinted-press: rgba(var(--spice-rgb-text), 0.14) !important;
+  --text-base: var(--spice-text) !important;
+  --text-subdued: var(--spice-subtext) !important;
+  --text-bright-accent: var(--mel-accent) !important;
+  --text-positive: var(--mel-accent) !important;
+  --text-announcement: var(--mel-accent) !important;
+  --essential-base: var(--spice-text) !important;
+  --essential-subdued: var(--spice-misc) !important;
+  --essential-bright-accent: var(--mel-accent) !important;
+  --essential-positive: var(--mel-accent) !important;
+  --essential-announcement: var(--mel-accent) !important;
+  --decorative-base: var(--spice-text) !important;
+  --decorative-subdued: var(--mel-hair-strong) !important;
+}
+
+.encore-bright-accent-set,
+.encore-dark-theme .encore-bright-accent-set,
+.encore-light-theme .encore-bright-accent-set {
+  --background-base: var(--mel-accent) !important;
+  --background-highlight: var(--spice-button-active) !important;
+  --background-press: var(--spice-button-active) !important;
+  --background-elevated-base: var(--mel-accent) !important;
+  --background-elevated-highlight: var(--spice-button-active) !important;
+  --background-elevated-press: var(--spice-button-active) !important;
+  --text-base: #fff !important;
+  --essential-base: #fff !important;
+}
+
+/* ---------- 2. Yazı tipi ve genel ---------- */
+html, body, button, input, textarea, select,
+.encore-text, [class*="encore-text"] {
+  font-family: var(--mel-font) !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+body { letter-spacing: -0.005em; }
+
+h1, h2,
+.encore-text-headline-large,
+.encore-text-headline-medium,
+.encore-text-title-large,
+.encore-text-title-medium {
+  font-family: var(--mel-font-display) !important;
+  letter-spacing: -0.022em !important;
+}
+
+::selection { background-color: rgba(var(--mel-accent-rgb), 0.3); }
+
+a { text-decoration-color: rgba(var(--mel-accent-rgb), 0.6) !important; }
+
+*:focus-visible {
+  outline: 3px solid rgba(var(--mel-accent-rgb), 0.45) !important;
+  outline-offset: 1px;
+  border-radius: var(--mel-r-sm);
+}
+
+/* ---------- 3. Pencere düzeni ----------
+   Sol: tam yükseklikte buzlu kenar çubuğu
+   Sağ üst: gezinme satırı + Apple tarzı oynatıcı araç çubuğu
+   Altında: içerik ve sağ panel */
+.Root__top-container,
+.global-nav .Root__top-container {
+  grid-template-areas:
+    "top-banner top-banner top-banner"
+    "left-sidebar global-nav global-nav"
+    "left-sidebar now-playing-bar now-playing-bar"
+    "left-sidebar main-view right-sidebar" !important;
+  grid-template-rows: auto auto auto 1fr !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  background-color: var(--spice-main) !important;
+}
+
+.Root__top-container > *,
+#Desktop_LeftSidebar_Id,
+#Desktop_PanelContainer_Id,
+.Root__nav-bar,
+.Root__main-view,
+.Root__right-sidebar,
+.Root__right-sidebar > *,
+.Root__now-playing-bar,
+.main-yourLibraryX-libraryContainer,
+.main-view-container {
+  border-radius: 0 !important;
+  margin: 0 !important;
+}
+
+/* Sütun ayırıcı tutamaçlar ince çizgi olsun */
+.LayoutResizer__resize-bar { opacity: 0; }
+.LayoutResizer__resize-bar:hover { opacity: 1; }
+.LayoutResizer__inline-end::after,
+.LayoutResizer__inline-start::after { background-color: var(--mel-hair-strong) !important; }
+
+/* ---------- 4. Kenar çubuğu ---------- */
+.Root__nav-bar,
+#Desktop_LeftSidebar_Id {
+  background-color: rgba(var(--spice-rgb-sidebar), 0.82) !important;
+  backdrop-filter: var(--mel-glass);
+  -webkit-backdrop-filter: var(--mel-glass);
+  border-right: 1px solid var(--mel-hair) !important;
+}
+
+/* Pencere düğmeleri (macOS trafik ışıkları) kenar çubuğunun üstüne düşer;
+   boşluk bırak ve pencereyi buradan da sürüklenebilir yap */
+#Desktop_LeftSidebar_Id::before {
+  content: "";
+  display: block;
+  flex: 0 0 auto;
+  height: 38px;
+  -webkit-app-region: drag;
+}
+
+#Desktop_LeftSidebar_Id > *,
+.Root__nav-bar nav,
+.Root__nav-bar .main-yourLibraryX-libraryContainer,
+.Root__nav-bar .main-yourLibraryX-library,
+.Root__nav-bar .main-yourLibraryX-entryPoints,
+.Root__nav-bar .main-navBar-mainNav > div,
+.Root__nav-bar [class*="encore-base-set"] {
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* "Kitaplık" başlığı: Apple'daki küçük gri bölüm başlığı */
+.main-yourLibraryX-header {
+  padding-top: 4px !important;
+  padding-bottom: 2px !important;
+}
+.main-yourLibraryX-header .encore-text,
+.main-yourLibraryX-header h2,
+.main-yourLibraryX-header button span {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: var(--spice-subtext) !important;
+  letter-spacing: 0.01em !important;
+}
+.main-yourLibraryX-header svg {
+  width: 14px; height: 14px;
+}
+
+/* Filtre çipleri ve arama/sıralama satırı daha sade */
+.main-yourLibraryX-filterArea,
+.main-yourLibraryX-libraryFilter { padding-top: 2px !important; padding-bottom: 6px !important; }
+
+.main-yourLibraryX-filters button span,
+.main-yourLibraryX-filterArea [role="checkbox"] span {
+  height: 24px !important;
+  padding: 0 10px !important;
+  font-size: 12px !important;
+  border-radius: 999px !important;
+  background-color: rgba(var(--spice-rgb-text), 0.07) !important;
+  color: var(--spice-text) !important;
+}
+.main-yourLibraryX-filters [aria-checked="true"] span,
+.main-yourLibraryX-filterArea [aria-checked="true"] span {
+  background-color: var(--mel-accent) !important;
+  color: #fff !important;
+}
+
+/* Kitaplık satırları: Apple kenar çubuğu gibi küçük simge + ad */
+.main-yourLibraryX-listItem,
+.main-yourLibraryX-listItem > div,
+.main-yourLibraryX-navLink,
+.main-navBar-navBarLink {
+  border-radius: var(--mel-r-sm) !important;
+}
+
+.main-yourLibraryX-listItem [role="group"],
+.main-yourLibraryX-listItem > div[role] {
+  padding-top: 3px !important;
+  padding-bottom: 3px !important;
+  min-height: 0 !important;
+}
+
+.main-yourLibraryX-listItem .main-image-image,
+.main-yourLibraryX-listItem img,
+.main-yourLibraryX-rowCover,
+.main-yourLibraryX-listItem [class*="ImageWrapper"],
+.main-yourLibraryX-listItem [data-encore-id="image"] {
+  border-radius: var(--mel-r-xs) !important;
+}
+
+.main-yourLibraryX-listItem .encore-text-body-medium,
+.main-yourLibraryX-listItem [class*="ListRowTitle"] {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+}
+.main-yourLibraryX-listItem .encore-text-body-small,
+.main-yourLibraryX-listItem [class*="ListRowDetails"] {
+  font-size: 11px !important;
+}
+
+.main-yourLibraryX-listItem:hover > div,
+.main-yourLibraryX-listItem [role="group"]:hover {
+  background-color: var(--mel-hover) !important;
+}
+
+.main-yourLibraryX-listItem [aria-selected="true"],
+.main-yourLibraryX-listItem[aria-selected="true"] > div,
+.main-yourLibraryX-listItem [aria-current="page"],
+.main-yourLibraryX-navLinkActive,
+.main-navBar-navBarLinkActive {
+  background-color: rgba(var(--spice-rgb-text), 0.11) !important;
+}
+
+/* Çalan öğe vurgu renginde */
+.main-yourLibraryX-listItem [class*="isPlaying"] .encore-text,
+.main-yourLibraryX-listItem [aria-current="true"] .encore-text-body-medium {
+  color: var(--mel-accent) !important;
+}
+
+/* Kenar çubuğu simgeleri vurgu renginde (Apple kenar çubuğu gibi) */
+.main-yourLibraryX-navLink svg,
+.main-navBar-navBarLink svg,
+.main-yourLibraryX-header button svg {
+  fill: var(--mel-accent) !important;
+  color: var(--mel-accent) !important;
+}
+
+/* ---------- 5. Üst gezinme satırı (geri/ileri, arama, profil) ---------- */
+.Root__globalNav,
+.global-nav .Root__globalNav {
+  background-color: rgba(var(--spice-rgb-player), 0.9) !important;
+  backdrop-filter: var(--mel-glass);
+  -webkit-backdrop-filter: var(--mel-glass);
+  padding-left: 10px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  border-bottom: 0 !important;
+}
+
+/* Kenar çubuğu artık soldaki pencere düğmelerinin altında, bu satırın sol boşluğu gerekmez */
+.Root__globalNav .main-globalNav-historyButtonsContainer { margin-left: 0 !important; }
+
+.main-globalNav-historyButtons button,
+.main-globalNav-navLink,
+.main-globalNav-icon,
+.Root__globalNav button[data-encore-id="buttonTertiary"],
+.Root__globalNav .main-topBar-button {
+  background-color: transparent !important;
+  color: var(--mel-icon) !important;
+  border-radius: var(--mel-r-sm) !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+.main-globalNav-historyButtons button:hover,
+.main-globalNav-navLink:hover,
+.Root__globalNav button:hover {
+  background-color: var(--mel-hover) !important;
+  color: var(--spice-text) !important;
+}
+.main-globalNav-historyButtons button svg,
+.main-globalNav-navLink svg { width: 16px; height: 16px; }
+
+/* Arama: macOS arama alanı */
+.main-globalNav-searchContainer > button { background: transparent !important; box-shadow: none !important; }
+
+.main-globalNav-searchInputContainer input,
+.Root__globalNav input[data-testid="search-input"],
+.x-searchInput-searchInputInput,
+.main-topBar-searchBar input {
+  height: 28px !important;
+  font-size: 13px !important;
+  border-radius: var(--mel-r-sm) !important;
+  background-color: rgba(var(--spice-rgb-text), 0.08) !important;
+  border: 1px solid var(--mel-hair) !important;
+  box-shadow: none !important;
+  color: var(--spice-text) !important;
+  padding-left: 30px !important;
+}
+.main-globalNav-searchInputContainer input:hover,
+.Root__globalNav input[data-testid="search-input"]:hover { background-color: rgba(var(--spice-rgb-text), 0.1) !important; }
+.main-globalNav-searchInputContainer input:focus,
+.Root__globalNav input[data-testid="search-input"]:focus {
+  border-color: rgba(var(--mel-accent-rgb), 0.7) !important;
+  box-shadow: 0 0 0 3px rgba(var(--mel-accent-rgb), 0.25) !important;
+}
+.main-globalNav-searchInputContainer svg,
+.main-globalNav-searchInputSection svg { width: 14px !important; height: 14px !important; color: var(--spice-subtext) !important; }
+.main-globalNav-searchInputKBDWrapper,
+.main-globalNav-browseButtonWrapper { display: none !important; }
+
+/* Ana sayfa düğmesi yuvarlak değil, düz */
+.main-globalNav-searchSection > button,
+.main-globalNav-searchSection a[href="/"] button,
+.Root__globalNav [data-testid="home-button"] {
+  background: transparent !important;
+  width: 30px !important; height: 30px !important;
+  min-width: 0 !important;
+}
+
+/* Profil fotoğrafı küçük */
+.Root__globalNav [data-testid="user-widget-link"] figure,
+.Root__globalNav [data-testid="user-widget-avatar"] { transform: scale(0.8); }
+
+/* "Uygulamayı yükle" / "Premium" gibi pazarlama düğmelerini gizle */
+.main-topBar-UpgradeButton,
+.Root__globalNav a[href*="download"],
+.Root__globalNav button[aria-label*="Premium"] { display: none !important; }
+
+/* ---------- 6. Oynatıcı araç çubuğu (Apple düzeni) ----------
+   [ karıştır  önceki  oynat  sonraki  tekrar ] [ ekran: kapak  şarkı  ilerleme ] [ ses  sözler  sıra ] */
+.Root__now-playing-bar,
+footer[data-testid="now-playing-bar"],
+aside[data-testid="now-playing-bar"] {
+  background-color: rgba(var(--spice-rgb-player), 0.9) !important;
+  backdrop-filter: var(--mel-glass);
+  -webkit-backdrop-filter: var(--mel-glass);
+  border-top: 0 !important;
+  border-bottom: 1px solid var(--mel-hair-strong) !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  z-index: 3;
+}
+
+.main-nowPlayingBar-container,
+.main-nowPlayingBar-nowPlayingBar,
+.Root__now-playing-bar div:has(> .main-nowPlayingBar-center) {
+  background: transparent !important;
+}
+
+/* Izgara: üç alanı yeniden diz */
+.main-nowPlayingBar-nowPlayingBar,
+.Root__now-playing-bar div:has(> .main-nowPlayingBar-center) {
+  display: grid !important;
+  grid-template-columns: minmax(200px, 1fr) minmax(320px, 620px) minmax(200px, 1fr) !important;
+  grid-template-areas: "controls lcd extra" !important;
+  align-items: center !important;
+  column-gap: 16px !important;
+  height: var(--mel-player-h) !important;
+  min-height: 0 !important;
+  padding: 0 14px !important;
+  position: relative;
+}
+
+/* Orta bölümün sarmalayıcılarını çöz: tuşlar sola, ilerleme çubuğu ekrana */
+.main-nowPlayingBar-center,
+.main-nowPlayingBar-center div:has(.player-controls__buttons):not(.player-controls__buttons),
+.main-nowPlayingBar-center [data-testid="player-controls"] {
+  display: contents !important;
+}
+
+.player-controls__buttons {
+  grid-area: controls !important;
+  justify-self: start !important;
+  justify-content: flex-start !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  width: auto !important;
+}
+.player-controls__left,
+.player-controls__right {
+  gap: 4px !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  justify-content: flex-start !important;
+}
+
+.main-nowPlayingBar-left {
+  grid-area: lcd !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: 46px;
+  align-self: center;
+  background-color: rgba(var(--spice-rgb-text), 0.055);
+  border: 1px solid var(--mel-hair);
+  border-radius: var(--mel-r-sm);
+  overflow: hidden;
+  position: relative;
+  padding: 0 !important;
+}
+
+.main-nowPlayingBar-right {
+  grid-area: extra !important;
+  width: auto !important;
+  min-width: 0 !important;
+  justify-self: end !important;
+}
+
+/* LCD ekran içeriği */
+.main-nowPlayingWidget-nowPlaying,
+[data-testid="now-playing-widget"] {
+  height: 100% !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0 !important;
+  transform: none !important;
+}
+
+.main-nowPlayingWidget-coverArt,
+.main-nowPlayingWidget-coverArtContainer,
+[data-testid="now-playing-widget"] > div:first-child:has(img) {
+  width: 46px !important;
+  height: 46px !important;
+  min-width: 46px !important;
+  margin: 0 !important;
+  flex: 0 0 46px !important;
+}
+.main-nowPlayingWidget-coverArt .cover-art,
+.main-nowPlayingWidget-coverArt img,
+[data-testid="cover-art-image"] {
+  width: 46px !important;
+  height: 46px !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+/* Kapak genişletme okunu gizle */
+.main-nowPlayingWidget-coverExpanded,
+.main-coverSlotCollapsed-expandButton { display: none !important; }
+
+.main-nowPlayingWidget-trackInfo,
+[data-testid="now-playing-widget"] .main-trackInfo-container {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 40px 7px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+}
+.main-nowPlayingWidget-trackInfo .main-trackInfo-name,
+[data-testid="context-item-info-title"],
+[data-testid="context-item-link"] {
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
+  color: var(--spice-text) !important;
+  justify-content: center;
+}
+.main-nowPlayingWidget-trackInfo .main-trackInfo-artists,
+[data-testid="context-item-info-subtitles"],
+[data-testid="context-item-info-artist"] {
+  font-size: 12px !important;
+  color: var(--spice-subtext) !important;
+  justify-content: center;
+}
+.main-nowPlayingWidget-trackInfo a:hover { color: var(--mel-accent) !important; }
+
+/* Beğen (kalp) LCD'nin sağ üstünde */
+.main-nowPlayingWidget-actionButtonWrapper,
+.main-nowPlayingWidget-plusButtonWrapper,
+[data-testid="now-playing-widget"] > div:last-child:has(button) {
+  position: absolute !important;
+  right: 6px;
+  top: 4px;
+  margin: 0 !important;
+  z-index: 2;
+}
+
+/* İlerleme çubuğu LCD'nin alt kenarında */
+.playback-bar {
+  grid-area: lcd !important;
+  align-self: end !important;
+  width: auto !important;
+  margin: 0 0 1px 47px !important;
+  height: 12px !important;
+  position: relative;
+  z-index: 2;
+  gap: 0 !important;
+  padding: 0 6px !important;
+}
+.playback-bar [data-testid="playback-progressbar"],
+.playback-bar .playback-progressbar { flex: 1 1 auto; margin: 0 !important; }
+
+.playback-bar__progress-time-elapsed,
+.main-playbackBarRemainingTime-container,
+[data-testid="playback-position"],
+[data-testid="playback-duration"] {
+  position: absolute !important;
+  bottom: 5px;
+  font-size: 9.5px !important;
+  font-variant-numeric: tabular-nums;
+  color: var(--spice-subtext) !important;
+  min-width: 0 !important;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  pointer-events: none;
+}
+.playback-bar__progress-time-elapsed,
+[data-testid="playback-position"] { left: 8px; text-align: left !important; }
+.main-playbackBarRemainingTime-container,
+[data-testid="playback-duration"] { right: 8px; text-align: right !important; }
+.Root__now-playing-bar:hover .playback-bar__progress-time-elapsed,
+.Root__now-playing-bar:hover .main-playbackBarRemainingTime-container,
+.Root__now-playing-bar:hover [data-testid="playback-position"],
+.Root__now-playing-bar:hover [data-testid="playback-duration"] { opacity: 1; }
+
+/* Çubuklar */
+.progress-bar,
+[data-testid="progress-bar"] {
+  --progress-bar-height: 3px !important;
+  --progress-bar-radius: 3px !important;
+  --fg-color: rgba(var(--spice-rgb-text), 0.55) !important;
+  --bg-color: rgba(var(--spice-rgb-text), 0.13) !important;
+  --mg-color: rgba(var(--spice-rgb-text), 0.25) !important;
+}
+.playback-bar .progress-bar:hover,
+.playback-bar .progress-bar--isDragging { --fg-color: var(--mel-accent) !important; }
+
+.progress-bar__slider,
+[data-testid="progress-bar-handle"] {
+  background-color: #fff !important;
+  border: 0.5px solid rgba(0, 0, 0, 0.18);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+  width: 11px !important;
+  height: 11px !important;
+}
+.playback-bar .progress-bar__slider,
+.playback-bar [data-testid="progress-bar-handle"] { width: 9px !important; height: 9px !important; }
+
+/* Sağ grup: ses, sözler, sıra */
+.main-nowPlayingBar-extraControls {
+  gap: 2px !important;
+  justify-content: flex-end !important;
+}
+.main-nowPlayingBar-extraControls > * { order: 5; }
+.main-nowPlayingBar-extraControls > :has([data-testid="control-button-npv"]),
+.main-nowPlayingBar-extraControls > [data-testid="control-button-npv"],
+.main-nowPlayingBar-extraControls > :has([data-testid="pip-toggle-button"]),
+.main-nowPlayingBar-extraControls > :has([data-testid="fullscreen-mode-button"]) { order: 1; }
+.main-nowPlayingBar-extraControls > :has([aria-describedby*="device"]),
+.main-nowPlayingBar-extraControls > :has([data-testid*="connect"]) { order: 2; }
+.main-nowPlayingBar-extraControls > .volume-bar,
+.main-nowPlayingBar-extraControls > :has(.volume-bar),
+.main-nowPlayingBar-extraControls > [data-testid="volume-bar"] { order: 3; }
+.main-nowPlayingBar-extraControls > :has([data-testid="lyrics-button"]),
+.main-nowPlayingBar-extraControls > [data-testid="lyrics-button"] { order: 8; }
+.main-nowPlayingBar-extraControls > :has([data-testid="control-button-queue"]),
+.main-nowPlayingBar-extraControls > [data-testid="control-button-queue"] { order: 9; }
+
+/* Ses: hoparlör – çubuk – yüksek hoparlör */
+.volume-bar,
+[data-testid="volume-bar"] {
+  flex: 0 0 auto !important;
+  width: 150px !important;
+  margin: 0 8px !important;
+  display: flex !important;
+  align-items: center;
+}
+.volume-bar .progress-bar,
+[data-testid="volume-bar"] .progress-bar {
+  --fg-color: rgba(var(--spice-rgb-text), 0.6) !important;
+}
+.volume-bar .progress-bar:hover { --fg-color: rgba(var(--spice-rgb-text), 0.75) !important; }
+.volume-bar::after,
+[data-testid="volume-bar"]::after {
+  content: "";
+  flex: 0 0 15px;
+  width: 15px; height: 15px;
+  margin-left: 6px;
+  background-color: var(--mel-icon);
+  -webkit-mask: var(--mel-i-volhi) center / contain no-repeat;
+}
+
+/* ---------- 7. Oynatıcı tuşları: özgün simgeler ---------- */
+.Root__now-playing-bar button {
+  color: var(--mel-icon) !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  transition: color 0.12s ease, background-color 0.12s ease, transform 0.1s ease;
+}
+.Root__now-playing-bar button:hover { color: var(--spice-text) !important; transform: none !important; }
+.Root__now-playing-bar button:active { transform: scale(0.92) !important; }
+.Root__now-playing-bar button > span,
+.Root__now-playing-bar button .ButtonInner,
+.Root__now-playing-bar button [class*="ButtonInner"] {
+  background-color: transparent !important;
+  color: inherit !important;
+  box-shadow: none !important;
+}
+/* Spotify'ın "etkin" noktasını kaldır */
+.Root__now-playing-bar button::after { display: none !important; }
+
+/* Simge değiştirilen tuşlar */
+[data-testid="control-button-playpause"],
+[data-testid="control-button-skip-back"],
+[data-testid="control-button-skip-forward"],
+[data-testid="control-button-shuffle"],
+[data-testid="control-button-repeat"],
+.Root__now-playing-bar [data-testid="lyrics-button"],
+.Root__now-playing-bar [data-testid="control-button-queue"],
+.volume-bar__icon-button,
+[data-testid="volume-bar-toggle-mute-button"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: var(--mel-r-sm) !important;
+}
+[data-testid="control-button-playpause"] svg,
+[data-testid="control-button-skip-back"] svg,
+[data-testid="control-button-skip-forward"] svg,
+[data-testid="control-button-shuffle"] svg,
+[data-testid="control-button-repeat"] svg,
+.Root__now-playing-bar [data-testid="lyrics-button"] svg,
+.Root__now-playing-bar [data-testid="control-button-queue"] svg,
+.volume-bar__icon-button svg,
+[data-testid="volume-bar-toggle-mute-button"] svg { display: none !important; }
+
+[data-testid="control-button-playpause"]::before,
+[data-testid="control-button-skip-back"]::before,
+[data-testid="control-button-skip-forward"]::before,
+[data-testid="control-button-shuffle"]::before,
+[data-testid="control-button-repeat"]::before,
+.Root__now-playing-bar [data-testid="lyrics-button"]::before,
+.Root__now-playing-bar [data-testid="control-button-queue"]::before,
+.volume-bar__icon-button::before,
+[data-testid="volume-bar-toggle-mute-button"]::before {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 18px;
+  background-color: currentColor;
+  -webkit-mask: var(--mel-ico) center / contain no-repeat;
+  mask: var(--mel-ico) center / contain no-repeat;
+}
+
+[data-testid="control-button-playpause"] { --mel-ico: var(--mel-i-play); width: 38px !important; height: 38px !important; }
+html.mel-playing [data-testid="control-button-playpause"] { --mel-ico: var(--mel-i-pause); }
+[data-testid="control-button-playpause"]::before { width: 26px; height: 26px; }
+[data-testid="control-button-playpause"],
+[data-testid="control-button-skip-back"],
+[data-testid="control-button-skip-forward"] { color: rgba(var(--spice-rgb-text), 0.85) !important; }
+
+[data-testid="control-button-skip-back"] { --mel-ico: var(--mel-i-prev); }
+[data-testid="control-button-skip-forward"] { --mel-ico: var(--mel-i-next); }
+[data-testid="control-button-skip-back"]::before,
+[data-testid="control-button-skip-forward"]::before { width: 24px; height: 24px; }
+
+[data-testid="control-button-shuffle"] { --mel-ico: var(--mel-i-shuffle); }
+[data-testid="control-button-repeat"] { --mel-ico: var(--mel-i-repeat); }
+html[data-mel-repeat="2"] [data-testid="control-button-repeat"] { --mel-ico: var(--mel-i-repeat1); }
+[data-testid="control-button-shuffle"]::before,
+[data-testid="control-button-repeat"]::before { width: 17px; height: 17px; }
+
+.Root__now-playing-bar [data-testid="lyrics-button"] { --mel-ico: var(--mel-i-lyrics); }
+.Root__now-playing-bar [data-testid="control-button-queue"] { --mel-ico: var(--mel-i-queue); }
+
+.volume-bar__icon-button,
+[data-testid="volume-bar-toggle-mute-button"] { --mel-ico: var(--mel-i-vollo); width: 22px !important; min-width: 22px !important; }
+html.mel-muted .volume-bar__icon-button,
+html.mel-muted [data-testid="volume-bar-toggle-mute-button"] { --mel-ico: var(--mel-i-volmute); }
+.volume-bar__icon-button::before,
+[data-testid="volume-bar-toggle-mute-button"]::before { width: 15px; height: 15px; }
+
+/* Etkin karıştır/tekrar/sözler/sıra: vurgu rengi ve hafif zemin */
+[data-testid="control-button-shuffle"][aria-checked="true"],
+[data-testid="control-button-repeat"][aria-checked="true"],
+[data-testid="control-button-repeat"][aria-checked="mixed"],
+html.mel-shuffle [data-testid="control-button-shuffle"],
+html[data-mel-repeat="1"] [data-testid="control-button-repeat"],
+html[data-mel-repeat="2"] [data-testid="control-button-repeat"] {
+  color: var(--mel-accent) !important;
+  background-color: rgba(var(--mel-accent-rgb), 0.13) !important;
+}
+.Root__now-playing-bar [data-testid="lyrics-button"][data-active="true"],
+.Root__now-playing-bar [data-testid="lyrics-button"][aria-pressed="true"],
+.Root__now-playing-bar [data-testid="control-button-queue"][data-active="true"],
+.Root__now-playing-bar [data-testid="control-button-queue"][aria-pressed="true"],
+.Root__now-playing-bar [data-testid="control-button-npv"][data-active="true"],
+.Root__now-playing-bar [data-testid="control-button-npv"][aria-pressed="true"] {
+  color: var(--spice-text) !important;
+  background-color: rgba(var(--spice-rgb-text), 0.12) !important;
+}
+
+.Root__now-playing-bar .main-nowPlayingBar-extraControls button svg { width: 16px; height: 16px; }
+
+/* ---------- 8. Kalp (beğen) her yerde ---------- */
+.main-addButton-button,
+button[data-testid="add-button"],
+.control-button-heart {
+  --mel-ico: var(--mel-i-heart);
+  color: var(--spice-subtext) !important;
+  background: transparent !important;
+}
+.main-addButton-button svg,
+button[data-testid="add-button"] svg,
+.control-button-heart svg { display: none !important; }
+.main-addButton-button::before,
+button[data-testid="add-button"]::before,
+.control-button-heart::before {
+  content: "";
+  display: block;
+  width: 16px; height: 16px;
+  background-color: currentColor;
+  -webkit-mask: var(--mel-ico) center / contain no-repeat;
+  mask: var(--mel-ico) center / contain no-repeat;
+}
+.main-addButton-button:hover,
+button[data-testid="add-button"]:hover { color: var(--mel-accent) !important; }
+.main-addButton-button[aria-checked="true"],
+.main-addButton-button.main-addButton-active,
+button[data-testid="add-button"][aria-checked="true"],
+.control-button-heart[aria-checked="true"] {
+  --mel-ico: var(--mel-i-heartfill);
+  color: var(--mel-accent) !important;
+}
+.main-addButton-button:active::before,
+button[data-testid="add-button"]:active::before { transform: scale(0.8); }
+.main-addButton-button[aria-checked="true"]::before { animation: mel-pop 0.28s ease; }
+@keyframes mel-pop { 0% { transform: scale(0.6); } 60% { transform: scale(1.2); } 100% { transform: scale(1); } }
+
+/* LCD içindeki kalp yalnızca beğenildiyse ya da üstüne gelinince görünür */
+.main-nowPlayingBar-left .main-addButton-button:not([aria-checked="true"]),
+.main-nowPlayingBar-left button[data-testid="add-button"]:not([aria-checked="true"]) { opacity: 0; }
+.main-nowPlayingBar-left:hover .main-addButton-button,
+.main-nowPlayingBar-left:hover button[data-testid="add-button"] { opacity: 1; }
+.main-nowPlayingBar-left .main-addButton-button::before,
+.main-nowPlayingBar-left button[data-testid="add-button"]::before { width: 13px; height: 13px; }
+
+/* ---------- 9. İçerik alanı ---------- */
+.Root__main-view,
+.main-view-container,
+.main-view-container__scroll-node,
+.main-view-container__scroll-node-child,
+.main-view-container__scroll-node-child-spacer,
+.main-view-container > div,
+.main-home-home {
+  background-color: var(--spice-main) !important;
+  background-image: none !important;
+}
+
+/* Spotify'ın renkli üst gradyanları kaldırıldı; Apple'daki düz arka plan */
+.main-entityHeader-background,
+.main-entityHeader-backgroundColor,
+.main-entityHeader-overlay,
+.main-entityHeader-gradient,
+.main-entityHeader-mermaidGradientOverlay,
+.main-actionBarBackground-background,
+.main-home-homeHeader,
+.main-topBar-overlay,
+.main-topBar-mixingBackground,
+.main-nowPlayingView-gradient {
+  background: transparent !important;
+  background-image: none !important;
+}
+.main-home-homeHeader { display: none !important; }
+
+/* Üst sabit çubuk: kaydırınca buzlu cam */
+.main-topBar-background {
+  background-color: rgba(var(--spice-rgb-main), 0.78) !important;
+  backdrop-filter: var(--mel-glass);
+  -webkit-backdrop-filter: var(--mel-glass);
+  border-bottom: 1px solid var(--mel-hair);
+}
+.main-topBar-topbarContent .encore-text,
+.main-entityHeader-topbarTitle { font-weight: 700 !important; font-size: 15px !important; }
+
+/* Bölüm başlıkları: "Senin İçin  >" */
+.main-shelf-title,
+.main-shelf-header h2,
+section[data-testid="component-shelf"] h2,
+.main-gridContainer-title {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+  color: var(--spice-text) !important;
+}
+.main-shelf-title a,
+.main-shelf-header h2 a,
+section[data-testid="component-shelf"] h2 a {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 4px;
+  color: var(--spice-text) !important;
+  text-decoration: none !important;
+}
+.main-shelf-title a::after,
+.main-shelf-header h2 a::after,
+section[data-testid="component-shelf"] h2 a::after {
+  content: "";
+  width: 14px; height: 14px;
+  background-color: var(--spice-subtext);
+  -webkit-mask: var(--mel-i-chevron) center / contain no-repeat;
+}
+.main-shelf-seeAll,
+.main-shelf-showAll,
+section[data-testid="component-shelf"] [data-testid="see-all-link"] {
+  color: var(--mel-accent) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+}
+.main-shelf-seeAll span,
+.main-shelf-showAll span { color: var(--mel-accent) !important; }
+
+/* ---------- 10. Kartlar: Apple ızgarası ---------- */
+.main-card-card {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  transition: none !important;
+}
+.main-card-card:hover,
+.main-card-card:focus-within { background: transparent !important; }
+
+.main-card-imageContainer,
+.main-cardImage-imageWrapper,
+.main-cardImage-image,
+.main-card-card img,
+.main-card-imagePlaceholder {
+  border-radius: var(--mel-r) !important;
+}
+.main-cardImage-imageWrapper,
+.main-card-imageContainer {
+  box-shadow: 0 1px 2px rgba(var(--spice-rgb-shadow), 0.1), 0 4px 14px rgba(var(--spice-rgb-shadow), 0.12) !important;
+  outline: 0.5px solid var(--mel-hair);
+  outline-offset: -0.5px;
+  margin-bottom: 8px !important;
+  overflow: hidden;
+}
+/* Üstüne gelince görselin kararması */
+.main-card-imageContainer::after,
+.main-cardImage-imageWrapper::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  pointer-events: none;
+}
+.main-card-card:hover .main-card-imageContainer::after,
+.main-card-card:hover .main-cardImage-imageWrapper::after { opacity: 1; }
+
+/* Sanatçılar yuvarlak kalır */
+.main-cardImage-circular,
+.main-card-card .main-cardImage-circular,
+.main-card-card .main-cardImage-imageWrapper:has(.main-cardImage-circular) { border-radius: 50% !important; }
+
+.main-card-cardMetadata { padding: 0 !important; min-height: 0 !important; }
+.main-cardHeader-text,
+.main-card-cardTitle,
+.main-card-cardMetadata .encore-text-body-medium {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: var(--spice-text) !important;
+  letter-spacing: -0.005em !important;
+}
+.main-cardSubHeader-root,
+.main-card-cardMetadata .encore-text-body-small {
+  font-size: 13px !important;
+  color: var(--spice-subtext) !important;
+  margin-top: 1px !important;
+}
+
+/* Kart oynat düğmesi: görselin sol altında küçük buzlu daire */
+.main-card-PlayButtonContainer,
+.main-heroCard-PlayButtonContainer,
+.view-homeShortcutsGrid-PlayButtonContainer {
+  right: auto !important;
+  left: 8px !important;
+  bottom: 8px !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+.main-card-PlayButtonContainer button > span,
+.main-card-PlayButtonContainer [data-testid="play-button"] > span,
+.main-heroCard-PlayButtonContainer button > span {
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  min-block-size: 30px !important;
+  inline-size: 30px !important;
+  block-size: 30px !important;
+  background-color: rgba(30, 30, 30, 0.55) !important;
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  box-shadow: none !important;
+  color: #fff !important;
+  padding: 0 !important;
+}
+.main-card-PlayButtonContainer button > span:hover { background-color: var(--mel-accent) !important; transform: none !important; }
+.main-card-PlayButtonContainer button svg,
+.main-heroCard-PlayButtonContainer button svg { width: 13px !important; height: 13px !important; fill: #fff !important; }
+
+/* Ana sayfa kısayol ızgarası: sade, yuvarlak köşeli */
+.view-homeShortcutsGrid-shortcut {
+  background-color: rgba(var(--spice-rgb-text), 0.06) !important;
+  border-radius: var(--mel-r) !important;
+  overflow: hidden;
+}
+.view-homeShortcutsGrid-shortcut:hover { background-color: rgba(var(--spice-rgb-text), 0.1) !important; }
+.view-homeShortcutsGrid-name { font-size: 13px !important; font-weight: 600 !important; }
+
+/* Filtre çipleri (Tümü, Müzik, Podcast'ler) */
+.main-home-filterChipsSection button span,
+.main-home-filterChipsContainer [role="checkbox"] span,
+.search-searchCategory-SearchCategory [role="checkbox"] span {
+  height: 26px !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
+  border-radius: 999px !important;
+  background-color: rgba(var(--spice-rgb-text), 0.07) !important;
+  color: var(--spice-text) !important;
+}
+.main-home-filterChipsSection [aria-checked="true"] span,
+.main-home-filterChipsContainer [aria-checked="true"] span,
+.search-searchCategory-SearchCategory [aria-checked="true"] span {
+  background-color: var(--mel-accent) !important;
+  color: #fff !important;
+}
+
+/* ---------- 11. Albüm / çalma listesi / sanatçı başlığı ---------- */
+.main-entityHeader-container {
+  padding-top: 28px !important;
+  padding-bottom: 20px !important;
+  min-height: 0 !important;
+  height: auto !important;
+  align-items: flex-end !important;
+  gap: 26px;
+}
+.main-entityHeader-imageContainer,
+.main-entityHeader-imageContainerNew {
+  width: clamp(190px, 22vw, 270px) !important;
+  height: clamp(190px, 22vw, 270px) !important;
+  min-width: 0 !important;
+  margin: 0 26px 0 0 !important;
+  align-self: flex-end;
+}
+.main-entityHeader-image,
+.main-entityHeader-imageContainer img,
+.main-entityHeader-imagePlaceholder,
+.main-entityHeader-shadow {
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: var(--mel-r) !important;
+  box-shadow: 0 2px 6px rgba(var(--spice-rgb-shadow), 0.12), 0 14px 40px rgba(var(--spice-rgb-shadow), 0.22) !important;
+}
+.main-entityHeader-image.main-entityHeader-circle,
+.main-entityHeader-circle img { border-radius: 50% !important; }
+
+.main-entityHeader-headerText { gap: 2px !important; justify-content: flex-end; }
+
+.main-entityHeader-pretitle,
+.main-entityHeader-headerText > .encore-text-body-small:first-child { display: none !important; }
+
+.main-entityHeader-title,
+.main-entityHeader-title h1,
+.main-entityHeader-titleInner,
+.main-entityHeader-headerText h1 {
+  font-family: var(--mel-font-display) !important;
+  font-size: clamp(22px, 2.3vw, 30px) !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.025em !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  -webkit-line-clamp: 2;
+}
+
+/* Sanatçı adı başlığın altında vurgu renginde ve büyük */
+.main-entityHeader-metaData,
+.main-entityHeader-metaDataText { font-size: 13px !important; color: var(--spice-subtext) !important; }
+.main-entityHeader-creatorWrapper a,
+.main-entityHeader-metaData a[href*="/artist/"],
+.main-entityHeader-metaData a[href*="/user/"] {
+  font-family: var(--mel-font-display) !important;
+  font-size: clamp(18px, 1.9vw, 24px) !important;
+  font-weight: 500 !important;
+  color: var(--mel-accent) !important;
+  letter-spacing: -0.02em;
+}
+.main-entityHeader-creatorWrapper img,
+.main-entityHeader-creatorWrapper figure,
+.main-entityHeader-metaData [data-testid="entity-image"] { display: none !important; }
+.main-entityHeader-divider { opacity: 0.6; }
+
+.main-entityHeader-subtitle,
+.main-entityHeader-headerText .encore-text-body-medium { color: var(--spice-subtext) !important; font-size: 13px !important; }
+
+/* Sanatçı tam genişlik başlığı (büyük fotoğraflı) */
+.main-entityHeader-withBackgroundImage .main-entityHeader-title h1 {
+  font-size: clamp(34px, 5vw, 64px) !important;
+  color: #fff !important;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- 12. Eylem çubuğu: kırmızı "Çal" ve "Karıştır" ---------- */
+.main-actionBar-ActionBar,
+.main-actionBar-ActionBarRow { padding-top: 4px !important; padding-bottom: 14px !important; gap: 10px !important; }
+
+.main-actionBar-ActionBarRow [data-testid="play-button"],
+.main-actionBar-ActionBarPlayButtonContainer [data-testid="play-button"],
+.main-actionBar-ActionBar .main-playButton-PlayButton button {
+  width: auto !important;
+  min-width: 0 !important;
+}
+.main-actionBar-ActionBarRow [data-testid="play-button"] > span,
+.main-actionBar-ActionBarPlayButtonContainer [data-testid="play-button"] > span,
+.main-actionBar-ActionBar .main-playButton-PlayButton button > span {
+  width: auto !important;
+  inline-size: auto !important;
+  min-inline-size: 0 !important;
+  height: 30px !important;
+  block-size: 30px !important;
+  min-block-size: 30px !important;
+  padding: 0 18px 0 14px !important;
+  gap: 7px;
+  border-radius: var(--mel-r-sm) !important;
+  background-color: var(--mel-accent) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex !important;
+  align-items: center;
+}
+.main-actionBar-ActionBarRow [data-testid="play-button"] > span::after,
+.main-actionBar-ActionBarPlayButtonContainer [data-testid="play-button"] > span::after,
+.main-actionBar-ActionBar .main-playButton-PlayButton button > span::after {
+  content: var(--mel-txt-play);
+  font-family: var(--mel-font);
+  color: #fff;
+}
+.main-actionBar-ActionBarRow [data-testid="play-button"] svg,
+.main-actionBar-ActionBarPlayButtonContainer [data-testid="play-button"] svg,
+.main-actionBar-ActionBar .main-playButton-PlayButton button svg {
+  width: 12px !important; height: 12px !important; fill: #fff !important; position: static !important;
+}
+.main-actionBar-ActionBarRow [data-testid="play-button"]:hover > span,
+.main-actionBar-ActionBar .main-playButton-PlayButton button:hover > span {
+  background-color: var(--spice-button-active) !important;
+  transform: none !important;
+}
+
+.main-actionBar-shuffleButton,
+.main-actionBar-ActionBarRow button[aria-label][data-testid*="shuffle"] {
+  height: 30px !important;
+  padding: 0 14px !important;
+  border-radius: var(--mel-r-sm) !important;
+  background-color: rgba(var(--mel-accent-rgb), 0.12) !important;
+  color: var(--mel-accent) !important;
+}
+.main-actionBar-shuffleButton svg { fill: var(--mel-accent) !important; color: var(--mel-accent) !important; }
+
+.main-actionBar-ActionBarRow > button,
+.main-actionBar-ActionBarRow > div > button,
+.main-actionBar-ActionBarRow [data-testid="more-button"] {
+  color: var(--mel-accent) !important;
+}
+.main-actionBar-ActionBarRow [data-testid="more-button"] svg { fill: var(--mel-accent) !important; }
+
+/* ---------- 13. Şarkı listesi ---------- */
+.main-trackList-trackList,
+.main-trackList-indexable { background: transparent !important; }
+
+.main-trackList-trackListHeader {
+  background-color: rgba(var(--spice-rgb-main), 0.88) !important;
+  backdrop-filter: var(--mel-glass);
+  -webkit-backdrop-filter: var(--mel-glass);
+  border-bottom: 1px solid var(--mel-hair) !important;
+  box-shadow: none !important;
+  margin-bottom: 4px;
+}
+.main-trackList-trackListHeaderRow,
+.main-trackList-trackListHeader [role="columnheader"] {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: var(--spice-subtext) !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  border: 0 !important;
+}
+
+.main-trackList-trackListRow {
+  border-radius: var(--mel-r-sm) !important;
+  transition: background-color 0.08s ease;
+}
+/* macOS liste görünümündeki çizgili satırlar */
+.main-trackList-trackListRowGrid:nth-child(even) > .main-trackList-trackListRow,
+[role="row"][aria-rowindex]:nth-child(even) > .main-trackList-trackListRow {
+  background-color: var(--mel-zebra);
+}
+.main-trackList-trackListRow:hover,
+.main-trackList-trackListRow:focus-within { background-color: var(--mel-hover) !important; }
+.main-trackList-trackListRow.main-trackList-selected,
+.main-trackList-trackListRow[aria-selected="true"],
+.main-trackList-selected,
+.main-trackList-trackListRow:has([aria-selected="true"]) {
+  background-color: var(--mel-accent) !important;
+}
+.main-trackList-trackListRow.main-trackList-selected *,
+.main-trackList-trackListRow[aria-selected="true"] * {
+  color: #fff !important;
+}
+
+.main-trackList-rowTitle,
+.main-trackList-trackListRow .encore-text-body-medium {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: var(--spice-text) !important;
+}
+.main-trackList-rowSubTitle,
+.main-trackList-trackListRow .encore-text-body-small,
+.main-trackList-rowSectionVariable,
+.main-trackList-rowSectionEnd,
+.main-trackList-duration {
+  font-size: 12.5px !important;
+  color: var(--spice-subtext) !important;
+}
+.main-trackList-rowSubTitle a,
+.main-trackList-rowSectionVariable a { color: var(--spice-subtext) !important; }
+.main-trackList-rowSubTitle a:hover,
+.main-trackList-rowSectionVariable a:hover { color: var(--mel-accent) !important; }
+
+.main-trackList-rowImage,
+.main-trackList-rowMainContent img {
+  border-radius: var(--mel-r-xs) !important;
+  box-shadow: 0 0 0 0.5px var(--mel-hair);
+}
+
+.main-trackList-number,
+.main-trackList-rowSectionIndex .encore-text {
+  font-size: 13px !important;
+  font-variant-numeric: tabular-nums;
+  color: var(--spice-subtext) !important;
+}
+
+/* Çalan şarkı: numara yerine vurgu renkli hoparlör, başlık vurgu renginde */
+.main-trackList-active .main-trackList-rowTitle,
+.main-trackList-active .encore-text-body-medium,
+.main-trackList-playingIcon { color: var(--mel-accent) !important; fill: var(--mel-accent) !important; }
+.main-trackList-playingIcon,
+.main-trackList-active img[src*="equaliser"] {
+  filter: none;
+}
+img[src*="equaliser"] {
+  filter: grayscale(1) brightness(0.9) sepia(1) hue-rotate(305deg) saturate(9);
+}
+
+.main-trackList-rowMoreButton,
+.main-trackList-trackListRow button[aria-haspopup="menu"] { color: var(--mel-accent) !important; }
+
+.main-trackList-trackListRow [data-testid="explicit-badge"],
+.main-trackList-rowBadges span[aria-label] {
+  border-radius: 3px !important;
+  background-color: rgba(var(--spice-rgb-text), 0.35) !important;
+  color: var(--spice-main) !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+}
+
+/* Disk başlığı ve albüm alt bilgisi */
+.main-trackList-discRow .encore-text { font-weight: 600 !important; color: var(--spice-subtext) !important; }
+.main-trackList-placeholder { background-color: transparent !important; }
+
+/* ---------- 14. Sağ panel: Sıradaki / Şu an çalan ---------- */
+.Root__right-sidebar,
+.Root__right-sidebar aside,
+.Root__right-sidebar > div,
+.main-nowPlayingView-panel,
+.main-buddyFeed-container {
+  background-color: rgba(var(--spice-rgb-sidebar), 0.86) !important;
+  backdrop-filter: var(--mel-glass);
+  -webkit-backdrop-filter: var(--mel-glass);
+}
+.Root__right-sidebar { border-left: 1px solid var(--mel-hair) !important; }
+.main-nowPlayingView-section,
+.main-nowPlayingView-aboutArtistV2,
+.main-nowPlayingView-credits,
+.main-nowPlayingView-nextInQueue,
+.main-nowPlayingView-queue {
+  background-color: rgba(var(--spice-rgb-text), 0.05) !important;
+  border-radius: var(--mel-r-lg) !important;
+}
+.main-nowPlayingView-sectionHeaderText,
+.main-nowPlayingView-headerText,
+.main-nowPlayingView-queueHeader .encore-text {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.015em !important;
+}
+.main-nowPlayingView-coverArt,
+.main-nowPlayingView-coverArtContainer img,
+.main-nowPlayingView-coverArtSquare {
+  border-radius: var(--mel-r-lg) !important;
+  box-shadow: 0 12px 34px rgba(var(--spice-rgb-shadow), 0.3) !important;
+}
+.main-nowPlayingView-queueItem,
+.main-nowPlayingView-queue [role="row"] > div { border-radius: var(--mel-r-sm) !important; }
+
+/* ---------- 15. Şarkı sözleri (tam sayfa ve tam ekran) ----------
+   Arka plan: çalan şarkının kapağından üretilen, yavaşça dönen bulanık renk alanı.
+   Satırlar: büyük ve kalın; etkin satır parlak, diğerleri soluk ve hafif bulanık. */
+.lyrics-lyrics-container,
+.Root__lyrics-cinema,
+.main-lyricsCinema-container,
+.main-nowPlayingView-lyricsContent {
+  --lyrics-color-active: #fff !important;
+  --lyrics-color-inactive: rgba(255, 255, 255, 0.34) !important;
+  --lyrics-color-passed: rgba(255, 255, 255, 0.34) !important;
+  --lyrics-color-background: transparent !important;
+  --lyrics-color-messaging: rgba(255, 255, 255, 0.7) !important;
+}
+
+.lyrics-lyrics-background {
+  background-color: #1a1a1a !important;
+  overflow: hidden !important;
+  isolation: isolate;
+}
+.lyrics-lyrics-background::before,
+.lyrics-lyrics-background::after,
+.main-lyricsCinema-container::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 160vmax; height: 160vmax;
+  margin: -80vmax 0 0 -80vmax;
+  background-image: var(--mel-cover);
+  background-size: cover;
+  background-position: center;
+  filter: blur(90px) saturate(1.8) brightness(0.72);
+  animation: mel-swirl 60s linear infinite;
+  z-index: -1;
+  pointer-events: none;
+}
+.lyrics-lyrics-background::after {
+  width: 110vmax; height: 110vmax;
+  margin: -70vmax 0 0 -20vmax;
+  animation-duration: 45s;
+  animation-direction: reverse;
+  opacity: 0.75;
+  mix-blend-mode: screen;
+  filter: blur(110px) saturate(2) brightness(0.55);
+}
+@keyframes mel-swirl { to { transform: rotate(360deg); } }
+.lyrics-lyrics-background > * { background: transparent !important; }
+
+/* Tam sayfa sözler: solda kapak ve şarkı bilgisi, sağda satırlar */
+.lyrics-lyrics-container {
+  display: grid !important;
+  grid-template-columns: minmax(240px, 38%) 1fr;
+  column-gap: 5vw;
+  padding: 0 4vw 0 5vw !important;
+  min-height: 100%;
+}
+.lyrics-lyrics-container::before {
+  content: var(--mel-title, "");
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+  position: sticky;
+  top: 14vh;
+  margin-top: 14vh;
+  width: min(100%, 380px);
+  justify-self: center;
+  padding-top: calc(min(100%, 380px) + 22px);
+  background-image: var(--mel-cover);
+  background-size: 100% auto;
+  background-position: top center;
+  background-repeat: no-repeat;
+  border-radius: 10px;
+  color: #fff;
+  font-family: var(--mel-font-display);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  filter: drop-shadow(0 18px 40px rgba(0, 0, 0, 0.45));
+}
+.lyrics-lyrics-container::after {
+  content: var(--mel-artist, "");
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+  position: sticky;
+  top: calc(14vh + min(28vw, 380px) + 50px);
+  margin-top: calc(14vh + min(100%, 380px) + 50px);
+  width: min(100%, 380px);
+  justify-self: center;
+  color: rgba(255, 255, 255, 0.62);
+  font-family: var(--mel-font-display);
+  font-size: 17px;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lyrics-lyrics-contentWrapper,
+.lyrics-lyrics-contentContainer {
+  grid-column: 2;
+  grid-row: 1;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  padding: 14vh 0 40vh !important;
+  max-width: 760px;
+}
+
+.lyrics-lyricsContent-lyric,
+.lyrics-lyricsContent-text {
+  font-family: var(--mel-font-display) !important;
+  font-size: clamp(26px, 2.7vw, 40px) !important;
+  line-height: 1.22 !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+  text-align: left !important;
+  margin: 0 0 0.62em 0 !important;
+  padding: 0.12em 0.3em !important;
+  border-radius: 10px;
+  transform-origin: left center;
+  transition: color 0.45s ease, filter 0.6s ease, opacity 0.45s ease, transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+.lyrics-lyricsContent-lyric {
+  color: var(--lyrics-color-inactive) !important;
+  filter: blur(1.4px);
+}
+.lyrics-lyricsContent-lyric.lyrics-lyricsContent-previous,
+.lyrics-lyricsContent-lyric.lyrics-lyricsContent-past {
+  color: rgba(255, 255, 255, 0.3) !important;
+  filter: blur(1.8px);
+}
+.lyrics-lyricsContent-lyric.lyrics-lyricsContent-active {
+  color: #fff !important;
+  filter: none !important;
+  transform: scale(1.02);
+  text-shadow: 0 0 22px rgba(255, 255, 255, 0.12);
+}
+.lyrics-lyricsContent-lyric.lyrics-lyricsContent-highlight { color: #fff !important; filter: none; }
+.lyrics-lyricsContent-lyric.lyrics-lyricsContent-isInteractive:hover {
+  filter: none !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+.lyrics-lyrics-contentWrapper:hover .lyrics-lyricsContent-lyric { filter: none; }
+.lyrics-lyricsContent-unsynced { color: rgba(255, 255, 255, 0.85) !important; filter: none !important; }
+.lyrics-lyricsContent-provider,
+.lyrics-lyricsContent-description {
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: rgba(255, 255, 255, 0.5) !important;
+  filter: none !important;
+}
+/* Sözler sayfasında üst çubuğu saydam yap */
+.Root__main-view:has(.lyrics-lyrics-container) .main-topBar-background { opacity: 0 !important; }
+
+/* Dar pencerede kapak gizlensin, satırlar tam genişlikte */
+@media (max-width: 980px) {
+  .lyrics-lyrics-container { grid-template-columns: 1fr; padding: 0 6vw !important; }
+  .lyrics-lyrics-container::before,
+  .lyrics-lyrics-container::after { display: none; }
+  .lyrics-lyrics-contentWrapper,
+  .lyrics-lyrics-contentContainer { grid-column: 1; }
+}
+
+/* Tam ekran (sinema) sözler */
+.Root__lyrics-cinema,
+.main-lyricsCinema-container {
+  background-color: #141414 !important;
+  overflow: hidden;
+  isolation: isolate;
+}
+.main-lyricsCinema-container::before { z-index: 0; }
+.main-lyricsCinema-content { position: relative; z-index: 1; }
+.Root__lyrics-cinema .lyrics-lyrics-container::before,
+.Root__lyrics-cinema .lyrics-lyrics-container::after { display: block; }
+
+/* Sağ paneldeki sözler: aynı tipografi, daha küçük */
+.main-nowPlayingView-lyricsContent .lyrics-lyricsContent-lyric,
+.main-nowPlayingView-lyricsContent [class*="lyricsContent-lyric"] {
+  font-size: 19px !important;
+  line-height: 1.3 !important;
+  margin-bottom: 0.5em !important;
+  color: rgba(var(--spice-rgb-text), 0.32) !important;
+  filter: none;
+  transform: none !important;
+}
+.main-nowPlayingView-lyricsContent .lyrics-lyricsContent-active { color: var(--spice-text) !important; }
+.main-nowPlayingView-lyricsGradient,
+.main-nowPlayingView-lyricsContent { background: transparent !important; -webkit-mask-image: none !important; mask-image: none !important; }
+.main-nowPlayingView-lyricsTitle { font-weight: 700 !important; }
+
+/* ---------- 16. Menüler, pencereler, ipuçları ---------- */
+.main-contextMenu-menu,
+#context-menu ul,
+#context-menu > div > ul,
+.main-contextMenu-tippy ul {
+  background-color: rgba(var(--spice-rgb-main-elevated), 0.82) !important;
+  backdrop-filter: blur(40px) saturate(180%);
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+  border: 0.5px solid var(--mel-hair-strong) !important;
+  border-radius: 9px !important;
+  padding: 5px !important;
+  box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.2), 0 12px 36px rgba(0, 0, 0, 0.3) !important;
+  min-width: 220px;
+}
+.main-contextMenu-menuItemButton,
+.main-contextMenu-menuItem > button,
+.main-contextMenu-menuItem > a {
+  height: 24px !important;
+  min-height: 24px !important;
+  padding: 0 10px !important;
+  border-radius: 5px !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  color: var(--spice-text) !important;
+  background: transparent !important;
+}
+.main-contextMenu-menuItemButton svg { width: 14px !important; height: 14px !important; }
+.main-contextMenu-menuItemButton:hover,
+.main-contextMenu-menuItemButton:focus,
+.main-contextMenu-menuItemButton[aria-expanded="true"] {
+  background-color: var(--mel-menu-hl) !important;
+  color: #fff !important;
+}
+.main-contextMenu-menuItemButton:hover *,
+.main-contextMenu-menuItemButton:focus * { color: #fff !important; fill: #fff !important; }
+.main-contextMenu-dividerAfter::after,
+.main-contextMenu-dividerBefore::before {
+  border-color: var(--mel-hair-strong) !important;
+  background-color: var(--mel-hair-strong) !important;
+  margin: 4px 10px !important;
+}
+.main-contextMenu-menuHeading { font-size: 11px !important; font-weight: 600 !important; color: var(--spice-subtext) !important; }
+
+.GenericModal,
+.GenericModal > div,
+.main-trackCreditsModal-container,
+.main-embedWidgetGenerator-container,
+[role="dialog"] > div.encore-base-set {
+  background-color: rgba(var(--spice-rgb-main-elevated), 0.9) !important;
+  backdrop-filter: blur(40px) saturate(180%);
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+  border: 0.5px solid var(--mel-hair-strong) !important;
+  border-radius: var(--mel-r-lg) !important;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.4) !important;
+}
+.GenericModal__overlay { background-color: rgba(0, 0, 0, 0.3) !important; }
+
+.main-contextMenu-tippy .tippy-box,
+.tippy-box[data-theme],
+.encore-tooltip,
+[role="tooltip"] > div {
+  background-color: rgba(var(--spice-rgb-main-elevated), 0.95) !important;
+  color: var(--spice-text) !important;
+  border: 0.5px solid var(--mel-hair-strong) !important;
+  border-radius: 5px !important;
+  font-size: 11.5px !important;
+  padding: 3px 8px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Bildirim çubuğu */
+.encore-announcement-set,
+[data-testid="toast"] > div,
+.Toast { border-radius: var(--mel-r) !important; }
+
+/* ---------- 17. Genel düğmeler ---------- */
+button[data-encore-id="buttonPrimary"] > span,
+.encore-text-body-medium-bold[data-encore-id="buttonPrimary"] {
+  background-color: var(--mel-accent) !important;
+  color: #fff !important;
+  border-radius: var(--mel-r-sm) !important;
+  transform: none !important;
+}
+button[data-encore-id="buttonSecondary"] {
+  border-radius: var(--mel-r-sm) !important;
+  border-color: var(--mel-hair-strong) !important;
+  color: var(--spice-text) !important;
+}
+button[data-encore-id="buttonSecondary"]:hover { border-color: var(--mel-accent) !important; transform: none !important; }
+
+/* Anahtar (toggle) düğmeler */
+input[type="checkbox"] + span[class*="Toggle"],
+.x-toggle-indicatorWrapper { border-radius: 999px !important; }
+input:checked + .x-toggle-indicatorWrapper,
+input:checked + span[class*="Toggle"] { background-color: #34c759 !important; }
+
+/* ---------- 18. Kaydırma çubuğu (macOS tarzı ince) ---------- */
+::-webkit-scrollbar { width: 11px; height: 11px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--spice-rgb-text), 0.22);
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover { background-color: rgba(var(--spice-rgb-text), 0.38); }
+::-webkit-scrollbar-corner { background: transparent; }
+.os-scrollbar-handle {
+  background: rgba(var(--spice-rgb-text), 0.22) !important;
+  border-radius: 999px !important;
+}
+.os-scrollbar-handle:hover { background: rgba(var(--spice-rgb-text), 0.38) !important; }
+.os-scrollbar-vertical { width: 10px !important; }
+
+/* ---------- 19. Arama sayfası ve türler ---------- */
+.x-categoryCard-CategoryCard,
+[data-testid="search-category-card"] {
+  border-radius: var(--mel-r-lg) !important;
+  overflow: hidden;
+}
+.x-categoryCard-CategoryCard img,
+[data-testid="search-category-card"] img { border-radius: var(--mel-r-sm) !important; }
+
+/* ---------- 20. Açık mod ince ayarları ---------- */
+.mel-light .lyrics-lyrics-background { background-color: #e9e9ec !important; }
+.mel-light .Root__nav-bar,
+.mel-light #Desktop_LeftSidebar_Id { background-color: rgba(var(--spice-rgb-sidebar), 0.9) !important; }
+.mel-light .main-nowPlayingBar-left { background-color: rgba(0, 0, 0, 0.035); border-color: rgba(0, 0, 0, 0.1); }
+.mel-light .main-contextMenu-menuItemButton:hover { background-color: #0a6cff !important; }
+
+:root {
+  --mel-i-star: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.7%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M12 3.3L14.5 9.26L20.94 9.8L16.04 14.01L17.53 20.3L12 16.95L6.47 20.3L7.96 14.01L3.06 9.8L9.5 9.26Z%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-starfill: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 3.3L14.5 9.26L20.94 9.8L16.04 14.01L17.53 20.3L12 16.95L6.47 20.3L7.96 14.01L3.06 9.8L9.5 9.26Z%22 fill=%22black%22 stroke=%22black%22 stroke-width=%221.3%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");
+  --mel-i-home: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M4.5 10.6 12 4.5l7.5 6.1V19a1 1 0 0 1-1 1h-4v-5.2h-5V20h-4a1 1 0 0 1-1-1z%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-browse: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Crect x=%224%22 y=%224%22 width=%226.6%22 height=%226.6%22 rx=%221.8%22/%3E%3Crect x=%2213.4%22 y=%224%22 width=%226.6%22 height=%226.6%22 rx=%221.8%22/%3E%3Crect x=%224%22 y=%2213.4%22 width=%226.6%22 height=%226.6%22 rx=%221.8%22/%3E%3Crect x=%2213.4%22 y=%2213.4%22 width=%226.6%22 height=%226.6%22 rx=%221.8%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-recent: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%228.2%22/%3E%3Cpath d=%22M12 7.6V12l3.1 2%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-artists: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Crect x=%229%22 y=%223.2%22 width=%226%22 height=%2210.4%22 rx=%223%22/%3E%3Cpath d=%22M6.2 11.2a5.8 5.8 0 0 0 11.6 0%22/%3E%3Cpath d=%22M12 17v3.6%22/%3E%3Cpath d=%22M9 20.6h6%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-albums: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Crect x=%223.8%22 y=%223.8%22 width=%2216.4%22 height=%2216.4%22 rx=%222.4%22/%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%223.6%22/%3E%3C/g%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%221%22 fill=%22black%22/%3E%3C/svg%3E");
+  --mel-i-songs: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M9.2 17.6V5.8l10-2.1v11.9%22/%3E%3Ccircle cx=%226.9%22 cy=%2217.6%22 r=%222.3%22/%3E%3Ccircle cx=%2216.9%22 cy=%2215.6%22 r=%222.3%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-playlists: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M4 6.2h11%22/%3E%3Cpath d=%22M4 11h11%22/%3E%3Cpath d=%22M4 15.8h6.5%22/%3E%3Cpath d=%22M18.6 17.3V9.4l2.4-.7%22/%3E%3Ccircle cx=%2216.7%22 cy=%2217.3%22 r=%221.9%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-settings: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M4 7.5h8.5%22/%3E%3Cpath d=%22M16.5 7.5H20%22/%3E%3Ccircle cx=%2214.5%22 cy=%227.5%22 r=%222%22/%3E%3Cpath d=%22M4 16.5h3.5%22/%3E%3Cpath d=%22M11.5 16.5H20%22/%3E%3Ccircle cx=%229.5%22 cy=%2216.5%22 r=%222%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-chevleft: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M15 5.5 8.5 12 15 18.5%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-chevright: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M9 5.5 15.5 12 9 18.5%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-plus: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M12 5v14%22/%3E%3Cpath d=%22M5 12h14%22/%3E%3C/g%3E%3C/svg%3E");
+  --mel-i-shuffle: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M3 7.5h2.8c2 0 3.2.9 4.3 2.6l2.4 3.8c1.1 1.7 2.3 2.6 4.3 2.6H20%22/%3E%3Cpath d=%22M3 16.5h2.8c1.3 0 2.3-.4 3.1-1.2%22/%3E%3Cpath d=%22M13.6 8.7c.8-.8 1.8-1.2 3.1-1.2H20%22/%3E%3Cpath d=%22M17.6 5 20.1 7.5 17.6 10%22/%3E%3Cpath d=%22M17.6 14 20.1 16.5 17.6 19%22/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ===== Melodia v4: Apple Music düzeni (Spotify 1.3.13 üzerinde canlı denendi) ===== */
+
+/* ---------- v4.1 Simge eşlemeleri: favori artık yıldız ---------- */
+:root {
+  --mel-i-heart: var(--mel-i-star);
+  --mel-i-heartfill: var(--mel-i-starfill);
+  --mel-sb-w: 240px;
+  --mel-cover-size: 240px;
+}
+
+/* ---------- v4.2 Pencere ızgarası ----------
+   Sol: tam yükseklikte kenar çubuğu (240px)
+   Sağ üst: oynatıcı araç çubuğu (pencereyi buradan sürükleyebilirsin)
+   Altında: içerik ve sağ panel. Üst gezinme satırı yok. */
+.Root__top-container { grid-template-rows: auto auto auto minmax(0, 1fr) !important; }
+.Root__top-container > #Desktop_LeftSidebar_Id,
+.Root__top-container > .Root__nav-bar { grid-row: 1 / 5 !important; grid-column: 1 !important; }
+.Root__top-container > .Root__now-playing-bar { grid-row: 3 !important; grid-column: 2 / 4 !important; }
+.Root__top-container > .Root__main-view { grid-row: 4 !important; grid-column: 2 !important; position: relative; }
+.Root__top-container > .Root__right-sidebar { grid-row: 4 !important; grid-column: 3 !important; }
+
+#Desktop_LeftSidebar_Id,
+.Root__nav-bar {
+  width: var(--mel-sb-w) !important;
+  min-width: var(--mel-sb-w) !important;
+  max-width: var(--mel-sb-w) !important;
+  padding-bottom: 46px !important;
+}
+#Desktop_LeftSidebar_Id > .LayoutResizer__resize-bar { display: none !important; }
+
+/* Oynatıcı araç çubuğu = pencerenin sürükleme alanı; tuşlar tıklanabilir kalır */
+.Root__now-playing-bar { -webkit-app-region: drag; }
+.Root__now-playing-bar :is(button, a, input, [role="slider"], [role="progressbar"], .progress-bar, .playback-progressbar, .playback-bar, .main-nowPlayingBar-left, .volume-bar, [data-testid="volume-bar"]) {
+  -webkit-app-region: no-drag;
+}
+
+/* Üst gezinme satırı kenar çubuğunun altına taşındı: yalnızca bildirimler,
+   arkadaş etkinliği, profil ve Marketplace bağlantısı kalır */
+.Root__top-container > .Root__globalNav,
+.Root__globalNav {
+  position: fixed !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  top: auto !important;
+  right: auto !important;
+  width: var(--mel-sb-w) !important;
+  height: 46px !important;
+  min-height: 46px !important;
+  padding: 0 8px 0 42px !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 4px !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-top: 1px solid var(--mel-hair) !important;
+  overflow: hidden !important;
+  z-index: 20;
+  -webkit-app-region: no-drag;
+}
+.Root__globalNav .main-globalNav-searchSection,
+.Root__globalNav .main-globalNav-historyButtons,
+.Root__globalNav .main-globalNav-historyButtonsWrapper > div:not(.custom-navlinks-scrollable_container) { display: none !important; }
+.Root__globalNav .main-globalNav-historyButtonsContainer,
+.Root__globalNav .main-globalNav-historyButtonsWrapper { margin: 0 !important; padding: 0 !important; min-width: 0 !important; flex: 0 1 auto !important; }
+.Root__globalNav .custom-navlinks-scrollable_container { max-width: 64px; }
+.Root__globalNav .main-globalNav-contentRight,
+.Root__globalNav .main-topBar-topbarContentRight { gap: 2px !important; padding: 0 !important; margin: 0 !important; }
+.Root__globalNav button { width: 28px !important; height: 28px !important; min-width: 28px !important; padding: 0 !important; justify-content: center !important; }
+.Root__globalNav button svg { width: 16px !important; height: 16px !important; }
+.Root__globalNav [data-testid="user-widget-link"] figure { transform: scale(0.72); }
+
+/* Ayarlar düğmesi (theme.js ekler) */
+#mel-settings {
+  position: fixed;
+  left: 8px;
+  bottom: 9px;
+  width: 28px;
+  height: 28px;
+  z-index: 21;
+  border: 0;
+  border-radius: var(--mel-r-sm);
+  background-color: transparent;
+  color: var(--mel-icon);
+  -webkit-app-region: no-drag;
+}
+#mel-settings::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  background-color: currentColor;
+  -webkit-mask: var(--mel-i-settings) center / contain no-repeat;
+}
+#mel-settings:hover { background-color: var(--mel-hover); color: var(--spice-text); }
+
+/* ---------- v4.3 Kenar çubuğu: arama + gezinme ---------- */
+#Desktop_LeftSidebar_Id::before { height: 40px !important; }
+#mel-sidenav {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 0 10px 2px;
+  -webkit-app-region: no-drag;
+}
+#mel-sidenav .mel-search {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  margin: 0 0 10px;
+  padding: 0 8px;
+  border-radius: 7px;
+  background-color: rgba(var(--spice-rgb-text), 0.075);
+  border: 0.5px solid var(--mel-hair);
+  cursor: text;
+}
+#mel-sidenav .mel-search::before {
+  content: "";
+  flex: 0 0 14px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--spice-subtext);
+  -webkit-mask: var(--mel-i-search) center / contain no-repeat;
+}
+#mel-sidenav .mel-search input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  margin-left: 6px;
+  border: 0;
+  outline: 0 !important;
+  background: transparent;
+  color: var(--spice-text);
+  font: 400 13px var(--mel-font);
+  -webkit-appearance: none;
+}
+#mel-sidenav .mel-search input::placeholder { color: var(--spice-subtext); }
+#mel-sidenav .mel-search input::-webkit-search-cancel-button { filter: grayscale(1); opacity: 0.6; }
+#mel-sidenav .mel-search:focus-within {
+  border-color: rgba(var(--mel-accent-rgb), 0.7);
+  box-shadow: 0 0 0 3px rgba(var(--mel-accent-rgb), 0.28);
+}
+#mel-sidenav .mel-nav-header {
+  padding: 12px 8px 4px;
+  font: 600 11px var(--mel-font);
+  color: var(--spice-subtext);
+  letter-spacing: 0.01em;
+}
+#mel-sidenav .mel-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 28px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--spice-text);
+  font: 400 13px var(--mel-font);
+  text-align: left;
+  cursor: default;
+}
+#mel-sidenav .mel-nav-item:hover { background-color: var(--mel-hover); }
+#mel-sidenav .mel-nav-item.mel-active { background-color: rgba(var(--spice-rgb-text), 0.11); }
+#mel-sidenav .mel-nav-item:focus-visible { outline: 2px solid rgba(var(--mel-accent-rgb), 0.6) !important; outline-offset: -2px; }
+#mel-sidenav .mel-nav-icon {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  background-color: var(--mel-accent);
+  -webkit-mask: var(--mel-ico) center / contain no-repeat;
+  mask: var(--mel-ico) center / contain no-repeat;
+}
+#mel-sidenav .mel-nav-label { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.mel-ico-home { --mel-ico: var(--mel-i-home); }
+.mel-ico-browse { --mel-ico: var(--mel-i-browse); }
+.mel-ico-recent { --mel-ico: var(--mel-i-recent); }
+.mel-ico-artists { --mel-ico: var(--mel-i-artists); }
+.mel-ico-albums { --mel-ico: var(--mel-i-albums); }
+.mel-ico-songs { --mel-ico: var(--mel-i-songs); }
+.mel-ico-playlists { --mel-ico: var(--mel-i-playlists); }
+
+/* Spotify'ın kitaplık başlığı, çipleri ve süzgeç satırı gizli; "Oluştur" düğmesi
+   küçük bir "+" olarak Çalma Listeleri başlığının sağına taşınır */
+html.mel-has-nav .main-yourLibraryX-header {
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: visible !important;
+}
+html.mel-has-nav .main-yourLibraryX-headerContent > div:first-child,
+html.mel-has-nav .main-yourLibraryX-headerContent > div:last-child > button:not(:first-child),
+html.mel-has-nav .main-yourLibraryX-libraryContainer > div:first-child > div:not(:has(header)):not(header),
+html.mel-has-nav .main-yourLibraryX-rootListHeader,
+html.mel-has-nav .main-yourLibraryX-filterArea { display: none !important; }
+html.mel-has-nav .main-yourLibraryX-headerContent > div:last-child > button:first-child {
+  position: fixed !important;
+  left: calc(var(--mel-sb-w) - 38px);
+  top: calc(var(--mel-create-top, -100px) - 18px);
+  width: 22px !important;
+  height: 22px !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  border-radius: 5px !important;
+  background: transparent !important;
+  color: var(--spice-subtext) !important;
+  z-index: 5;
+}
+html.mel-has-nav .main-yourLibraryX-headerContent > div:last-child > button:first-child > span { display: none !important; }
+html.mel-has-nav .main-yourLibraryX-headerContent > div:last-child > button:first-child svg { width: 12px !important; height: 12px !important; margin: 0 auto; }
+html.mel-has-nav .main-yourLibraryX-headerContent > div:last-child > button:first-child:hover { background-color: var(--mel-hover) !important; color: var(--spice-text) !important; }
+
+/* Kitaplık satırları: küçük kapak + ad (Apple kenar çubuğu gibi) */
+#Desktop_LeftSidebar_Id .main-yourLibraryX-libraryItemContainer { padding: 0 2px !important; }
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [role="group"] {
+  padding: 0 8px !important;
+  min-height: 0 !important;
+  border-radius: 6px !important;
+}
+/* Spotify listesi sabit satır yüksekliğiyle sanallaştırıldığı için satır yüksekliği korunur;
+   kapak 32px, tek satırlık ad */
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [role="group"] { grid-template-columns: 32px minmax(0, 1fr) !important; column-gap: 10px !important; }
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [role="group"] > div:nth-child(3),
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [role="group"] > div:nth-child(3) div,
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [role="group"] > div:nth-child(3) img {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+}
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem img { border-radius: 4px !important; }
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [role="group"] > div:nth-child(3) .main-playButton-PlayButton { display: none !important; }
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [id^="listrow-subtitle"],
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [id^="listrow-subtitle"] + * { display: none !important; }
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem [id^="listrow-title"] {
+  font: 400 13px var(--mel-font) !important;
+  color: var(--spice-text) !important;
+}
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem div:has(> [id^="listrow-title"]) { gap: 0 !important; }
+
+/* ---------- v4.4 İçerik alanı: geri / ileri okları ---------- */
+#mel-history {
+  position: absolute;
+  top: 8px;
+  left: 14px;
+  z-index: 6;
+  display: flex;
+  gap: 2px;
+}
+#mel-history .mel-hist {
+  position: relative;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background-color: transparent;
+  color: var(--mel-icon);
+}
+#mel-history .mel-hist::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  background-color: currentColor;
+  -webkit-mask: var(--mel-i-chevleft) center / contain no-repeat;
+}
+#mel-history .mel-hist-fwd::before { -webkit-mask-image: var(--mel-i-chevright); }
+#mel-history .mel-hist:hover:not(:disabled) { background-color: var(--mel-hover); color: var(--spice-text); }
+#mel-history .mel-hist:disabled { opacity: 0.3; }
+html.mel-lyrics-open #mel-history .mel-hist { color: rgba(255, 255, 255, 0.8); }
+.Root__main-view .main-view-container__scroll-node-child { padding-top: 30px; }
+html.mel-lyrics-open .Root__main-view .main-view-container__scroll-node-child { padding-top: 0; }
+
+/* Gezinmeden sonra içerik çevresinde odak çizgisi görünmesin */
+.Root__main-view :is(.main-view-container, .main-view-container__scroll-node, main, section, [tabindex="-1"]):focus,
+.Root__main-view :is(.main-view-container, .main-view-container__scroll-node, main, section, [tabindex="-1"]):focus-visible,
+.Root__main-view:focus-visible { outline: none !important; box-shadow: none !important; }
+
+/* ---------- v4.5 Oynatıcı araç çubuğu ---------- */
+[data-testid="control-button-playpause"] > *,
+[data-testid="control-button-skip-back"] > *,
+[data-testid="control-button-skip-forward"] > *,
+.Root__now-playing-bar [data-testid="lyrics-button"] > *,
+.Root__now-playing-bar [data-testid="control-button-queue"] > *,
+.volume-bar__icon-button > *,
+[data-testid="volume-bar-toggle-mute-button"] > * { display: none !important; }
+[data-testid="control-button-playpause"],
+[data-testid="control-button-playpause"]:hover {
+  background: transparent !important;
+  --background-base: transparent !important;
+  --background-highlight: transparent !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+}
+[data-testid="control-button-playpause"]::before { width: 26px !important; height: 26px !important; flex: 0 0 auto; }
+
+/* Karıştır ve tekrar (bu sürümde data-testid yok; konumla seç) */
+.player-controls__left > button:first-child,
+.player-controls__right > button:last-child {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  padding: 0 !important;
+  border-radius: var(--mel-r-sm) !important;
+}
+.player-controls__left > button:first-child > *,
+.player-controls__right > button:last-child > * { display: none !important; }
+.player-controls__left > button:first-child::before,
+.player-controls__right > button:last-child::before {
+  content: "";
+  display: block;
+  width: 17px;
+  height: 17px;
+  background-color: currentColor;
+  -webkit-mask: var(--mel-ico) center / contain no-repeat;
+}
+.player-controls__left > button:first-child { --mel-ico: var(--mel-i-shuffle); }
+.player-controls__right > button:last-child { --mel-ico: var(--mel-i-repeat); }
+html[data-mel-repeat="2"] .player-controls__right > button:last-child { --mel-ico: var(--mel-i-repeat1); }
+html.mel-shuffle .player-controls__left > button:first-child,
+html[data-mel-repeat="1"] .player-controls__right > button:last-child,
+html[data-mel-repeat="2"] .player-controls__right > button:last-child {
+  color: var(--mel-accent) !important;
+  background-color: rgba(var(--mel-accent-rgb), 0.13) !important;
+}
+
+.main-nowPlayingBar-nowPlayingBar,
+.Root__now-playing-bar div:has(> .main-nowPlayingBar-center) {
+  grid-template-columns: minmax(max-content, 1fr) minmax(260px, 600px) minmax(max-content, 1fr) !important;
+  column-gap: 20px !important;
+  height: 52px !important;
+}
+.volume-bar, [data-testid="volume-bar"] { width: 120px !important; margin: 0 6px 0 10px !important; }
+.Root__now-playing-bar [data-testid="pip-toggle-button"],
+.Root__now-playing-bar [data-testid="fullscreen-mode-button"],
+[data-testid^="now-playing-widget"] button[role="switch"] { display: none !important; }
+/* Ekran (LCD): ad ve sanatçı ortada, süreler ilerleme çizgisinin iki ucunda */
+[data-testid="now-playing-widget-v2"] > div:nth-child(2) {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  padding: 0 44px 9px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+[data-testid="now-playing-widget-v2"] > div:nth-child(2) > div { max-width: 100%; display: flex; justify-content: center; }
+[data-testid="now-playing-widget-v2"] > div:nth-child(2) a { justify-content: center; }
+[data-testid="now-playing-widget-v2"] > div:nth-child(2) > div:nth-child(2) a { font-size: 12.5px !important; font-weight: 500 !important; color: var(--spice-text) !important; }
+[data-testid="now-playing-widget-v2"] > div:nth-child(2) > div:nth-child(3),
+[data-testid="now-playing-widget-v2"] > div:nth-child(2) > div:nth-child(3) a { font-size: 12px !important; color: var(--spice-subtext) !important; }
+.Root__now-playing-bar .playback-bar { padding: 0 34px !important; }
+.Root__now-playing-bar [data-testid="playback-position"],
+.Root__now-playing-bar [data-testid="playback-duration"] {
+  opacity: 0.9 !important;
+  bottom: 0 !important;
+  top: 50% !important;
+  transform: translateY(-50%);
+  width: 30px !important;
+  font-size: 9px !important;
+}
+.Root__now-playing-bar [data-testid="playback-position"] { left: 2px !important; text-align: right !important; }
+.Root__now-playing-bar [data-testid="playback-duration"] { right: 2px !important; text-align: left !important; }
+
+/* ---------- v4.6 Favori (yıldız): yalnızca Kitaplık / çalma listesi düğmeleri ---------- */
+button[aria-checked]:is([aria-label*="library" i], [aria-label*="playlist" i], [aria-label*="kitaplı" i], [aria-label*="çalma listesi" i], [aria-label*="liked" i], [aria-label*="beğen" i]):not([role="switch"]):not([aria-label*="download" i]):not([aria-label*="indir" i]) {
+  --mel-ico: var(--mel-i-star);
+  color: var(--spice-subtext) !important;
+  background: transparent !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+}
+button[aria-checked]:is([aria-label*="library" i], [aria-label*="playlist" i], [aria-label*="kitaplı" i], [aria-label*="çalma listesi" i], [aria-label*="liked" i], [aria-label*="beğen" i]):not([role="switch"]):not([aria-label*="download" i]):not([aria-label*="indir" i]) > * { display: none !important; }
+button[aria-checked]:is([aria-label*="library" i], [aria-label*="playlist" i], [aria-label*="kitaplı" i], [aria-label*="çalma listesi" i], [aria-label*="liked" i], [aria-label*="beğen" i]):not([role="switch"]):not([aria-label*="download" i]):not([aria-label*="indir" i])::before {
+  content: "";
+  display: block !important;
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+  -webkit-mask: var(--mel-ico) center / contain no-repeat;
+  mask: var(--mel-ico) center / contain no-repeat;
+}
+button[aria-checked="true"]:is([aria-label*="library" i], [aria-label*="playlist" i], [aria-label*="kitaplı" i], [aria-label*="çalma listesi" i], [aria-label*="liked" i], [aria-label*="beğen" i]):not([role="switch"]):not([aria-label*="download" i]):not([aria-label*="indir" i]):not(#mel-x) {
+  --mel-ico: var(--mel-i-starfill);
+  color: var(--mel-accent) !important;
+}
+button[aria-checked]:is([aria-label*="library" i], [aria-label*="playlist" i], [aria-label*="kitaplı" i], [aria-label*="çalma listesi" i], [aria-label*="liked" i], [aria-label*="beğen" i]):not([role="switch"]):not([aria-label*="download" i]):not([aria-label*="indir" i]):hover:not(#mel-x) { color: var(--mel-accent) !important; }
+.main-actionBar-ActionBarRow button[aria-checked]:is([aria-label*="library" i], [aria-label*="playlist" i], [aria-label*="kitaplı" i])::before { width: 22px; height: 22px; }
+.main-nowPlayingBar-left button[aria-checked]::before { width: 13px !important; height: 13px !important; }
+.main-nowPlayingBar-left button[aria-checked]:not([aria-checked="true"]) { opacity: 0; }
+.main-nowPlayingBar-left:hover button[aria-checked] { opacity: 1; }
+button[aria-checked="true"]:is([aria-label*="library" i], [aria-label*="playlist" i])::before { animation: mel-pop 0.28s ease; }
+
+/* ---------- v4.7 Düz arka plan (koyu ve açık mod): Spotify'ın renkli başlıkları ---------- */
+.Root__main-view [style*="--background-base"],
+.Root__main-view .main-view-container__scroll-node-child div[style^="background-color"]:not(a > div:has(> img)),
+.Root__main-view [style*="linear-gradient"]:not(img),
+.Root__right-sidebar [style*="linear-gradient"]:not(img) {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+.Root__main-view [data-testid="entity-header"] > div:first-child:not(.main-entityHeader-contentWrapper),
+.Root__main-view .main-actionBar-ActionBarRow ~ div[style*="--background"],
+.Root__main-view [class*="DaFzhRDyNpM9dr4DBTM9"],
+.Root__main-view [class*="DaFzhRDyNpM9dr4DBTM9"]::after { background: transparent !important; opacity: 0 !important; }
+.search-searchCategory-contentArea::before,
+.search-searchCategory-contentArea::after { background: none !important; display: none !important; }
+.search-searchCategory-contentArea,
+.spicetify-sc-maskGradient { -webkit-mask-image: none !important; mask-image: none !important; }
+
+/* Albüm ekranındaki video küçük resmi (Apple'da yok) */
+[data-testid="watch-feed-entity-button"] { display: none !important; }
+
+/* ---------- v4.8 Ana sayfa: büyük başlık, çipler yok ---------- */
+.Root__main-view main > div:has(> section[data-testid="home-page"]) > div:has(.search-searchCategory-contentArea),
+.Root__main-view main > div:has(> section[data-testid="home-page"]) > div[style*="background-color"] { display: none !important; }
+[data-testid="home-page"] .main-home-content::before {
+  content: var(--mel-txt-home, "Home");
+  display: block;
+  margin: 4px 0 20px;
+  font: 700 30px/1.15 var(--mel-font-display);
+  letter-spacing: -0.025em;
+  color: var(--spice-text);
+}
+
+/* ---------- v4.9 Albüm ve çalma listesi başlığı (Apple düzeni) ---------- */
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-entityHeader-container { padding-top: 6px !important; padding-bottom: 0 !important; }
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-entityHeader-imageContainer {
+  width: var(--mel-cover-size) !important;
+  height: var(--mel-cover-size) !important;
+  margin: 0 26px 0 0 !important;
+}
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-entityHeader-headerText {
+  justify-content: flex-end !important;
+  padding-bottom: 50px !important;
+  height: var(--mel-cover-size) !important;
+}
+.main-entityHeader-metaData { flex-wrap: wrap !important; row-gap: 6px !important; }
+.main-entityHeader-creatorWrapper { flex-basis: 100% !important; }
+.main-entityHeader-creatorWrapper + .main-entityHeader-divider { display: none !important; }
+section[data-testid="album-page"] .main-entityHeader-metaData > span:not(.main-entityHeader-creatorWrapper),
+section[data-testid="album-page"] .main-entityHeader-metaData [data-testid="release-date"] {
+  font: 600 11px var(--mel-font) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--spice-subtext) !important;
+}
+/* Şarkı sayısı ve süre Apple'daki gibi listenin altına (theme.js metni taşır) */
+section[data-testid="album-page"] .main-entityHeader-metaData > div:last-child:not(.main-entityHeader-creatorWrapper),
+section[data-testid="album-page"] .main-entityHeader-metaData > div:last-child:not(.main-entityHeader-creatorWrapper) ~ *,
+section[data-testid="album-page"] .main-entityHeader-metaData > .main-entityHeader-divider:nth-last-child(2) { display: none !important; }
+section[data-testid="album-page"] .main-trackList-trackList::after {
+  content: var(--mel-album-meta, "");
+  display: block;
+  padding: 14px 0 0 12px;
+  font: 400 13px var(--mel-font);
+  color: var(--spice-subtext);
+}
+
+/* Eylem çubuğu: kapakla aynı hizada, metnin altında iki eşit kırmızı düğme */
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow {
+  margin-top: -56px !important;
+  padding-left: calc(var(--mel-cover-size) + 26px + var(--content-spacing, 24px)) !important;
+  padding-bottom: 22px !important;
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow > * { pointer-events: auto; }
+/* Üst kapsayıcılar 44px yükseklikte ve taşmayı kesiyor: yukarı kaydırılan satır görünsün diye taşmaya izin ver */
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarContainer,
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarContainer > div {
+  overflow: visible !important;
+}
+.main-actionBar-ActionBarRow [data-testid="play-button"] > span,
+.main-actionBar-ActionBarRow > button[data-encore-id="buttonPrimary"] > span {
+  min-width: 108px !important;
+  justify-content: center !important;
+  border-radius: 7px !important;
+}
+.main-actionBar-ActionBarRow button:is([aria-label*="shuffle" i], [aria-label*="karıştır" i]):not(#mel-x) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px;
+  min-width: 108px !important;
+  height: 30px !important;
+  padding: 0 16px !important;
+  border-radius: 7px !important;
+  background-color: var(--mel-accent) !important;
+  color: #fff !important;
+  font: 600 13px var(--mel-font);
+}
+.main-actionBar-ActionBarRow button:is([aria-label*="shuffle" i], [aria-label*="karıştır" i]):not(#mel-x) > * { display: none !important; }
+.main-actionBar-ActionBarRow button:is([aria-label*="shuffle" i], [aria-label*="karıştır" i]):not(#mel-x)::before {
+  content: "";
+  width: 15px;
+  height: 15px;
+  background-color: #fff;
+  -webkit-mask: var(--mel-i-shuffle) center / contain no-repeat;
+}
+.main-actionBar-ActionBarRow button:is([aria-label*="shuffle" i], [aria-label*="karıştır" i]):not(#mel-x)::after { content: var(--mel-txt-shuffle); }
+.main-actionBar-ActionBarRow button:is([aria-label*="shuffle" i], [aria-label*="karıştır" i]):not(#mel-x):hover { background-color: var(--spice-button-active) !important; }
+
+/* Albüm listesi: başlık satırı ve dinlenme sayısı yok, şarkı başına sanatçı satırı yok */
+section[data-testid="album-page"] .main-trackList-trackListHeader { display: none !important; }
+section[data-testid="album-page"] .main-trackList-trackListRow {
+  grid-template-columns: [index] 28px [first] minmax(0, 1fr) [last] minmax(120px, auto) !important;
+}
+section[data-testid="album-page"] .main-trackList-rowSectionVariable { display: none !important; }
+section[data-testid="album-page"] .main-trackList-rowSectionStart [class*="rowSubTitle"],
+section[data-testid="album-page"] .main-trackList-rowSectionStart > div > span:not(:first-child) { display: none !important; }
+section[data-testid="album-page"] .main-trackList-trackListRowGrid:nth-child(even) > .main-trackList-trackListRow,
+section[data-testid="album-page"] [role="row"]:nth-child(even) > .main-trackList-trackListRow { background-color: transparent; }
+section[data-testid="album-page"] .main-trackList-trackListRow { border-bottom: 0.5px solid var(--mel-hair); border-radius: 0 !important; }
+section[data-testid="album-page"] .main-trackList-trackListRow:hover { border-radius: 6px !important; }
+
+/* ---------- v4.10 Sağ panel (sıra ve sözler) ---------- */
+.Root__right-sidebar [style*="--lyrics-color"] {
+  --lyrics-color-active: var(--spice-text) !important;
+  --lyrics-color-inactive: rgba(var(--spice-rgb-text), 0.35) !important;
+  --lyrics-color-passed: rgba(var(--spice-rgb-text), 0.35) !important;
+  --lyrics-color-background: transparent !important;
+  --lyrics-color-messaging: var(--spice-subtext) !important;
+  background-color: transparent !important;
+}
+.Root__right-sidebar [data-testid="lyrics-npv-section"] {
+  background-color: rgba(var(--spice-rgb-text), 0.06) !important;
+  background-image: none !important;
+  border-radius: var(--mel-r-lg) !important;
+  overflow: hidden !important;
+}
+.Root__right-sidebar [data-testid="lyrics-npv-section"] * { background-color: transparent !important; }
+/* Açık modda medya üstündeki başlık yazıları beyaz kalsın */
+.mel-light #Desktop_PanelContainer_Id [data-testid="lyrics-npv-section"] ~ * { color: inherit; }
+
+/* ---------- v4.11 Sözler sayfası ---------- */
+:is(html.mel-lyrics-open .Root__main-view, .Root__main-view:has([style*="--lyrics-color-active"])) .main-view-container {
+  position: relative;
+  overflow: clip;
+  isolation: isolate;
+  background-color: #161616 !important;
+}
+:is(html.mel-lyrics-open .Root__main-view, .Root__main-view:has([style*="--lyrics-color-active"])) .main-view-container::before,
+:is(html.mel-lyrics-open .Root__main-view, .Root__main-view:has([style*="--lyrics-color-active"])) .main-view-container::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 170vmax;
+  height: 170vmax;
+  margin: -85vmax 0 0 -85vmax;
+  background-image: var(--mel-cover);
+  background-size: cover;
+  background-position: center;
+  filter: blur(90px) saturate(1.9) brightness(0.68);
+  animation: mel-swirl 70s linear infinite;
+  z-index: 0;
+  pointer-events: none;
+}
+:is(html.mel-lyrics-open .Root__main-view, .Root__main-view:has([style*="--lyrics-color-active"])) .main-view-container::after {
+  width: 120vmax;
+  height: 120vmax;
+  margin: -75vmax 0 0 -30vmax;
+  animation-duration: 48s;
+  animation-direction: reverse;
+  mix-blend-mode: screen;
+  opacity: 0.7;
+  filter: blur(120px) saturate(2.2) brightness(0.5);
+}
+:is(html.mel-lyrics-open .Root__main-view, .Root__main-view:has([style*="--lyrics-color-active"])) :is(.main-view-container__scroll-node, .main-view-container__scroll-node-child, .main-view-container__scroll-node-child-spacer, .main-view-container > div) {
+  background: transparent !important;
+  position: relative;
+  z-index: 1;
+}
+:is(.Root__main-view, .mel-lyr-host) [style*="--lyrics-color-active"] {
+  --lyrics-color-active: #fff !important;
+  --lyrics-color-inactive: rgba(255, 255, 255, 0.35) !important;
+  --lyrics-color-passed: rgba(255, 255, 255, 0.3) !important;
+  --lyrics-color-background: transparent !important;
+  --lyrics-color-messaging: rgba(255, 255, 255, 0.7) !important;
+  background: transparent !important;
+}
+:is(.Root__main-view, .mel-lyr-host) [style*="--lyrics-color-active"]::before { display: none !important; }
+
+/* Solda kapak + şarkı adı + sanatçı (theme.js ekler; tıklamayı engellemez) */
+#mel-lyric-side { display: none; }
+html.mel-lyrics-open #mel-lyric-side {
+  display: block;
+  position: absolute;
+  left: 5%;
+  top: 50%;
+  width: 34%;
+  max-width: 400px;
+  transform: translateY(-55%);
+  z-index: 3;
+  pointer-events: none;
+  text-align: center;
+  font-family: var(--mel-font-display);
+}
+#mel-lyric-side img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2), 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+#mel-lyric-side .mel-ls-title {
+  margin-top: 22px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#mel-lyric-side .mel-ls-artist {
+  margin-top: 4px;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Satırlar sağ tarafta (yüzdeler sözler alanının genişliğine göre) */
+:is(.Root__main-view, .mel-lyr-host) [style*="--lyrics-color-active"] > div:nth-child(2) {
+  padding-left: 44% !important;
+  padding-right: 5% !important;
+  padding-top: 14vh !important;
+  padding-bottom: 38vh !important;
+  text-align: left !important;
+}
+:is(.Root__main-view, .mel-lyr-host) [style*="--lyrics-color-active"] > div:nth-child(2) > div,
+:is(.Root__main-view, .mel-lyr-host) [style*="--lyrics-color-active"] > div:nth-child(2) > div > div {
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  max-width: 760px;
+}
+:is(.Root__main-view, .mel-lyr-host) :is(.mel-lyr-line, .MFEBmMwUCW5Qmg8VwGim) {
+  font-family: var(--mel-font-display) !important;
+  font-size: clamp(22px, 2.15vw, 34px) !important;
+  line-height: 1.2 !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+  text-align: left !important;
+  margin: 0 0 0.6em 0 !important;
+  padding: 0.12em 0.3em !important;
+  border-radius: 10px;
+  transform-origin: left center;
+  transition: color 0.45s ease, filter 0.6s ease, transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+:is(.Root__main-view, .mel-lyr-host) :is(.mel-lyr-line, .MFEBmMwUCW5Qmg8VwGim) * { font: inherit !important; letter-spacing: inherit !important; }
+/* Uzaklığa göre artan bulanıklık (theme.js satırları işaretler) */
+:is(.Root__main-view, .mel-lyr-host) .mel-lyr-line[data-mel-dist="1"] { filter: blur(0.3px); }
+:is(.Root__main-view, .mel-lyr-host) .mel-lyr-line[data-mel-dist="2"] { filter: blur(0.7px); }
+:is(.Root__main-view, .mel-lyr-host) .mel-lyr-line[data-mel-dist="3"] { filter: blur(1.1px); }
+:is(.Root__main-view, .mel-lyr-host) .mel-lyr-line[data-mel-dist="4"] { filter: blur(1.5px); }
+:is(.Root__main-view, .mel-lyr-host) .mel-lyr-line.mel-lyr-active { filter: none !important; transform: scale(1.03); }
+/* Yedek: theme.js çalışmazsa Spotify'ın kendi sınıfları */
+html:not(.mel-lyrics-open) .Root__main-view .MFEBmMwUCW5Qmg8VwGim.NToFVceZLenbhmfcDb3s { filter: blur(1.6px); }
+html:not(.mel-lyrics-open) .Root__main-view .MFEBmMwUCW5Qmg8VwGim.tixQoLB1xUrPglVJ91J4 { filter: blur(1.2px); }
+:is(.Root__main-view, .mel-lyr-host) [style*="--lyrics-color-active"]:hover :is(.mel-lyr-line, .MFEBmMwUCW5Qmg8VwGim) { filter: none !important; }
+:is(.Root__main-view, .mel-lyr-host) :is(.mel-lyr-line, .MFEBmMwUCW5Qmg8VwGim):hover { background-color: rgba(255, 255, 255, 0.08) !important; }
+:is(.Root__main-view, .mel-lyr-host) [style*="--lyrics-color-active"] p { font-size: 12px !important; color: rgba(255, 255, 255, 0.5) !important; }
+
+@media (max-width: 1100px) {
+  html.mel-lyrics-open #mel-lyric-side { display: none; }
+  :is(.Root__main-view, .mel-lyr-host) [style*="--lyrics-color-active"] > div:nth-child(2) { padding-left: 6% !important; }
+}
+
+/* ---------- v4.12 Açık mod ---------- */
+.mel-light #mel-sidenav .mel-search { background-color: rgba(0, 0, 0, 0.055); }
+.mel-light .Root__globalNav { border-top-color: rgba(0, 0, 0, 0.08) !important; }
+
+/* v4.13 İndir düğmesi: Apple'daki gibi küçük ve sade (vurgu rengi yok) */
+.main-actionBar-ActionBarRow button:is([aria-label*="download" i], [aria-label*="indir" i]) svg {
+  width: 20px !important; height: 20px !important;
+  fill: var(--spice-subtext) !important; color: var(--spice-subtext) !important;
+}
+.main-actionBar-ActionBarRow button:is([aria-label*="download" i], [aria-label*="indir" i]):hover svg { fill: var(--mel-accent) !important; color: var(--mel-accent) !important; }
+
+/* v4.14 Sağ panel kapalıyken kalan ince "peek" şeridini gizle; içerik tam genişliğe yayılsın */
+.Root__top-container > .Root__right-sidebar:not(:has(.LayoutResizer__resize-bar)) { display: none !important; }
+.Root__top-container:has(> .Root__right-sidebar:not(:has(.LayoutResizer__resize-bar))) > .Root__main-view { grid-column: 2 / 4 !important; }
+
+/* Beğenilen Şarkılar: Spotify'ın tür filtresi çipleri (Apple'da yok) */
+section[data-testid="playlist-page"] .search-searchCategory-contentArea:has([role="listbox"][aria-label*="filter" i]),
+section[data-testid="playlist-page"] .search-searchCategory-contentArea:has([role="listbox"][aria-label*="filtre" i]) { display: none !important; }
+
+/* v4.15 Tam ekran ("sinema") sözler katmanı: Apple'ın tam ekran oynatıcısı gibi
+   solda kapak, sağda sözler, arkada kapaktan türeyen yavaş dönen bulanık renkler */
+.mel-lyr-host:not(.Root__main-view) {
+  isolation: isolate;
+  /* hidden değil clip: büyük arka plan katmanları programatik kaydırmayla içeriği yana itmesin */
+  overflow: clip !important;
+  background-color: #161616 !important;
+}
+.mel-lyr-host:not(.Root__main-view)::before,
+.mel-lyr-host:not(.Root__main-view)::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 170vmax;
+  height: 170vmax;
+  margin: -85vmax 0 0 -85vmax;
+  background-image: var(--mel-cover);
+  background-size: cover;
+  background-position: center;
+  filter: blur(90px) saturate(1.9) brightness(0.68);
+  animation: mel-swirl 70s linear infinite;
+  z-index: 0;
+  pointer-events: none;
+}
+.mel-lyr-host:not(.Root__main-view)::after {
+  width: 120vmax;
+  height: 120vmax;
+  margin: -75vmax 0 0 -30vmax;
+  animation-duration: 48s;
+  animation-direction: reverse;
+  mix-blend-mode: screen;
+  opacity: 0.7;
+  filter: blur(120px) saturate(2.2) brightness(0.5);
+}
+.mel-lyr-host:not(.Root__main-view) > * { background: transparent !important; }
+.mel-lyr-host:not(.Root__main-view)::before, .mel-lyr-host:not(.Root__main-view)::after { z-index: -1 !important; }
+.mel-lyr-host:not(.Root__main-view) [style*="--cinema-mode-bg-color-from"],
+.mel-lyr-host:not(.Root__main-view) [style*="--cinema-mode-bg-color-from"] * {
+  --cinema-mode-bg-color-from: transparent !important;
+  --cinema-mode-bg-color-to: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+.mel-lyr-host:not(.Root__main-view) #mel-lyric-side { position: fixed; z-index: 5; }
+.mel-lyr-host:not(.Root__main-view) [style*="--lyrics-color-active"] > div:nth-child(2) { padding-top: 30vh !important; padding-bottom: 45vh !important; }
+.mel-lyr-host:not(.Root__main-view) :is(.mel-lyr-line, .MFEBmMwUCW5Qmg8VwGim) { font-size: clamp(26px, 2.6vw, 42px) !important; }
+/* Katman açıkken kenar çubuğu alt bilgisi ve ayarlar düğmesi görünmesin */
+html.mel-cinema :is(.Root__globalNav, #mel-settings) { visibility: hidden !important; }
+
+/* v4.16 Kitaplık küçük resimleri: Spotify'ın 60px'lik gölgesi kenar çubuğunda gri bir şerit bırakıyor */
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem :has(> img), 
+#Desktop_LeftSidebar_Id .main-yourLibraryX-listItem img { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12) !important; }
+
+/* ===== Melodia v5: hizalama düzeltmeleri ve daha çok Apple Music ===== */
+:root {
+  /* Klasör simgesi (tema için çizildi) */
+  --mel-i-folder: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath stroke=%22black%22 stroke-width=%221.8%22 stroke-linejoin=%22round%22 fill=%22none%22 d=%22M3.6 7.2c0-1 .8-1.8 1.8-1.8h4l2 2.2h7.2c1 0 1.8.8 1.8 1.8v8.2c0 1-.8 1.8-1.8 1.8H5.4c-1 0-1.8-.8-1.8-1.8z%22/%3E%3C/svg%3E");
+}
+
+/* ---------- v5.1 Albüm / çalma listesi başlığı: düğme satırı başlıkla aynı solda başlar ----------
+   Eylem çubuğunun kendi iç boşluğu (content-spacing) zaten satırı kapakla hizalıyor;
+   üstüne yalnızca kapak genişliği + 26px aralık eklenir. */
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow {
+  padding-left: calc(var(--mel-cover-size) + 26px) !important;
+}
+/* Düğmelerin altı kapağın altıyla aynı çizgide */
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow {
+  margin-top: -34px !important;
+  min-height: 0 !important;
+  height: 30px !important;
+  align-items: center !important;
+  padding-top: 0 !important;
+  padding-bottom: 22px !important;
+  box-sizing: content-box;
+}
+
+/* Kendi çalma listelerinde Çal düğmesinin yanında 122px'lik bir süs katmanı var; satırı uzatmasın */
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow .main-actionBar-ActionBarPlayButtonContainer {
+  height: 30px !important;
+  display: flex !important;
+  align-items: center !important;
+  position: relative;
+}
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow .main-actionBar-ActionBarPlayButtonContainer > div:not(.main-topBar-playButtonWrapper) {
+  position: absolute !important;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+/* Çal ve Karıştır eşit genişlikte (Apple'daki gibi) */
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow .main-playButton-PlayButton button > span,
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow button:is([aria-label*="shuffle" i], [aria-label*="karıştır" i]):not(#mel-x) {
+  width: 112px !important;
+  min-width: 112px !important;
+  max-width: 112px !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow .main-playButton-PlayButton { margin-right: 10px !important; }
+
+/* ---------- v5.2 Şarkı numarası başlıkla tam ortalı ----------
+   Spotify numarayı 24px'lik kutuya göre -4px yukarı kaydırıyor; kutuyu doldurup dikeyde ortala */
+.main-trackList-rowMarker { display: flex !important; align-items: center !important; justify-content: flex-end; }
+.main-trackList-rowMarker > .main-trackList-number {
+  top: 0 !important;
+  bottom: 0 !important;
+  inset-inline: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  line-height: 1 !important;
+}
+
+/* ---------- v5.3 Ana sayfa kartları: görselin altındaki koyu şerit yok ----------
+   Kapsayıcı tam kare ve saydam; yumuşak gölge yalnızca görselin kendisinde */
+.main-card-imageContainer,
+.main-cardImage-imageWrapper {
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+  margin-bottom: 0 !important;
+  overflow: visible !important;
+}
+.main-card-imageContainer { aspect-ratio: 1 / 1; height: auto !important; margin-bottom: 8px !important; }
+.main-cardImage-imageWrapper { padding-bottom: 100% !important; height: 0 !important; }
+.main-cardImage-imageWrapper .main-cardImage-image,
+.main-card-imageContainer .main-card-imagePlaceholder {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18) !important;
+  outline: 0.5px solid var(--mel-hair);
+  outline-offset: -0.5px;
+}
+.main-cardImage-imageWrapper .main-cardImage-circular { outline: 0; }
+/* koyulaşma katmanı görselin köşeleriyle aynı */
+.main-card-imageContainer::after { border-radius: var(--mel-r); }
+.main-card-card .main-cardImage-imageWrapper:has(.main-cardImage-circular) ~ *::after,
+.main-card-card .main-card-imageContainer:has(.main-cardImage-circular)::after { border-radius: 50%; }
+
+/* ---------- v5.4 Tam ekran sözler: üstte ve altta yumuşak soldurma, buzlu yuvarlak düğmeler ---------- */
+.mel-lyr-host:not(.Root__main-view) .mel-lyr-scroller {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 64px, #000 190px, #000 calc(100% - 150px), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, transparent 64px, #000 190px, #000 calc(100% - 150px), transparent 100%);
+}
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn {
+  min-width: 32px !important;
+  height: 32px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  color: #fff !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+  justify-content: center !important;
+  align-items: center !important;
+  transition: background-color 0.15s ease;
+}
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn:hover { background-color: rgba(255, 255, 255, 0.22) !important; }
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn[aria-pressed="true"],
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn[aria-checked="true"] { background-color: rgba(255, 255, 255, 0.3) !important; }
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn :is(svg, span) { color: #fff !important; fill: #fff !important; }
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn svg { width: 15px !important; height: 15px !important; }
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn::after,
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn::before { display: none !important; }
+/* "Videoya geç" hapı: aynı buzlu cam, yazılı */
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn:not([class*="e-101111-legacy-button"]) {
+  gap: 6px;
+  padding: 0 14px !important;
+  font: 600 12px var(--mel-font) !important;
+}
+:is(.mel-lyr-host:not(.Root__main-view), .mel-ovl) button.mel-cin-btn:not([class*="e-101111-legacy-button"]) * { background: transparent !important; }
+/* Sözler kaydırılınca çıkan "Eşitle" düğmesi de buzlu hap */
+html.mel-cinema .over-cinema-scroll button {
+  border-radius: 16px !important;
+  background-color: rgba(255, 255, 255, 0.14) !important;
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  color: #fff !important;
+  box-shadow: none !important;
+}
+html.mel-cinema .over-cinema-scroll button:hover { background-color: rgba(255, 255, 255, 0.24) !important; }
+html.mel-cinema .over-cinema-scroll button > span {
+  background: transparent !important;
+  color: #fff !important;
+  min-block-size: 32px !important;
+  padding-block: 0 !important;
+  font: 600 13px var(--mel-font) !important;
+}
+html.mel-cinema .over-cinema-scroll button svg { fill: #fff !important; width: 14px; height: 14px; }
+
+/* ---------- v5.5 "Şurada çalıyor" bağlantı şeridi: ince ve sakin ---------- */
+[data-testid="now-playing-bar"] > .EgAo7_ZXuNWqXBv5I4ag,
+[data-testid="now-playing-bar"] > .encore-bright-accent-set:last-child {
+  height: 22px !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 14px !important;
+  border-radius: 0 !important;
+  border-top: 0.5px solid var(--mel-hair) !important;
+  background-color: rgba(var(--mel-accent-rgb), 0.12) !important;
+  justify-content: flex-end !important;
+  gap: 5px;
+  color: var(--mel-accent) !important;
+  --background-base: transparent !important;
+  --text-base: var(--mel-accent) !important;
+  --essential-base: var(--mel-accent) !important;
+}
+[data-testid="now-playing-bar"] > :is(.EgAo7_ZXuNWqXBv5I4ag, .encore-bright-accent-set:last-child) svg {
+  width: 12px !important;
+  height: 12px !important;
+  margin: 0 !important;
+  fill: var(--mel-accent) !important;
+  color: var(--mel-accent) !important;
+}
+[data-testid="now-playing-bar"] > :is(.EgAo7_ZXuNWqXBv5I4ag, .encore-bright-accent-set:last-child) :is(button, span) {
+  font: 500 11px var(--mel-font) !important;
+  color: var(--mel-accent) !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  min-height: 0 !important;
+}
+
+/* ---------- v5.6 Kenar çubuğu: sade çalma listesi listesi (theme.js kurar) ---------- */
+#mel-pllist {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 0 10px 12px;
+  -webkit-app-region: no-drag;
+}
+#mel-pllist::-webkit-scrollbar { width: 0; }
+#mel-pllist .mel-pl-row {
+  flex: 0 0 28px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 28px;
+  padding: 0 8px 0 calc(8px + var(--mel-depth, 0) * 16px);
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--spice-text);
+  font: 400 13px var(--mel-font);
+  text-align: left;
+  cursor: default;
+  min-width: 0;
+}
+#mel-pllist .mel-pl-row:hover { background-color: var(--mel-hover); }
+#mel-pllist .mel-pl-row.mel-active { background-color: rgba(var(--spice-rgb-text), 0.11); }
+#mel-pllist .mel-pl-row.mel-active .mel-pl-name { color: var(--mel-accent); }
+#mel-pllist .mel-pl-row:focus-visible { outline: 2px solid rgba(var(--mel-accent-rgb), 0.6) !important; outline-offset: -2px; }
+#mel-pllist .mel-pl-thumb {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: rgba(var(--spice-rgb-text), 0.08);
+  position: relative;
+}
+#mel-pllist .mel-pl-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#mel-pllist .mel-pl-thumb:is(.mel-pl-glyph, .mel-pl-glyph-folder) { background-color: transparent; }
+#mel-pllist .mel-pl-thumb:is(.mel-pl-glyph, .mel-pl-glyph-folder)::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  background-color: var(--mel-accent);
+  -webkit-mask: var(--mel-i-playlists) center / contain no-repeat;
+}
+#mel-pllist .mel-pl-thumb.mel-pl-glyph-folder::before { -webkit-mask-image: var(--mel-i-folder); }
+#mel-pllist .mel-pl-name { flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+#mel-pllist .mel-pl-folder { padding-left: calc(2px + var(--mel-depth, 0) * 16px); gap: 4px; }
+#mel-pllist .mel-pl-folder .mel-pl-thumb { margin-right: 4px; }
+#mel-pllist .mel-pl-chev {
+  flex: 0 0 14px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--spice-subtext);
+  -webkit-mask: var(--mel-i-chevron) center / 10px no-repeat;
+  transition: transform 0.15s ease;
+}
+#mel-pllist .mel-pl-folder.mel-open .mel-pl-chev { transform: rotate(90deg); }
+
+/* Spotify'ın kitaplık listesi yalnızca Kitaplık öğesi (Son Eklenenler / Sanatçılar / Albümler /
+   Tüm Çalma Listeleri) seçiliyken görünür; diğer zamanlarda bizim listemiz */
+html.mel-has-pllist:not(.mel-lib-open) #Desktop_LeftSidebar_Id .main-yourLibraryX-libraryItemContainer { display: none !important; }
+html.mel-has-pllist:not(.mel-lib-open) #Desktop_LeftSidebar_Id .main-yourLibraryX-entryPoints { flex: 0 0 auto !important; min-height: 0 !important; }
+html.mel-lib-open #mel-pllist { display: none !important; }
+
+/* ---------- v5.7 Ana sayfa: kısayol kutuları yok, "Tümünü göster" vurgu renginde ---------- */
+/* Kısayollar gidince "Ana Sayfa" başlığı kendi satırında kalsın (kapsayıcı yatay esnek kutu) */
+[data-testid="home-page"] .main-home-content::before { flex: 0 0 100%; width: 100%; }
+.view-homeShortcutsGrid-shortcuts,
+section.view-homeShortcutsGrid-shortcuts { display: none !important; }
+[data-testid="component-shelf"] a:is([href^="/section/"], [href="/recents"], [href^="/genre/"], [href*="show-all"]) > span,
+[data-testid="component-shelf"] .e-101111-legacy-list-row__slot a > span.encore-internal-color-text-subdued {
+  color: var(--mel-accent) !important;
+  font: 400 13px var(--mel-font) !important;
+}
+[data-testid="component-shelf"] .e-101111-legacy-list-row__slot a:hover > span { text-decoration: none !important; opacity: 0.8; }
+
+/* ---------- v5.8 Arama sonuçları ---------- */
+/* Süzgeç çipleri: Apple tarzı bölümlü satır */
+html.mel-search-page .Root__main-view [data-encore-id="chip"] {
+  height: 26px !important;
+  min-height: 0 !important;
+  border-radius: 7px !important;
+  background-color: rgba(var(--spice-rgb-text), 0.08) !important;
+  color: var(--spice-text) !important;
+  box-shadow: none !important;
+}
+html.mel-search-page .Root__main-view [data-encore-id="chip"] > span {
+  padding: 0 12px !important;
+  min-height: 0 !important;
+  height: 26px !important;
+  display: flex !important;
+  align-items: center !important;
+  font: 500 13px var(--mel-font) !important;
+  background: transparent !important;
+  color: inherit !important;
+}
+html.mel-search-page .Root__main-view [data-encore-id="chip"]:hover { background-color: rgba(var(--spice-rgb-text), 0.13) !important; }
+html.mel-search-page .Root__main-view [data-encore-id="chip"][aria-checked="true"] {
+  background-color: var(--mel-accent) !important;
+  color: #fff !important;
+}
+html.mel-search-page .Root__main-view :has(> a > [data-encore-id="chip"]) { gap: 6px !important; }
+html.mel-search-page .Root__main-view a:has(> [data-encore-id="chip"]) { margin: 0 !important; }
+/* En iyi sonuç kartındaki oynat düğmesi: kırmızı daire */
+html.mel-search-page .Root__main-view [data-testid="play-button"] button[data-encore-id="buttonPrimary"] > span {
+  border-radius: 50% !important;
+  background-color: var(--mel-accent) !important;
+  color: #fff !important;
+}
+html.mel-search-page .Root__main-view [data-testid="play-button"] button[data-encore-id="buttonPrimary"]:hover > span { background-color: var(--spice-button-active) !important; transform: none !important; }
+/* "Şarkı / Sanatçı / Albüm" etiketleri: düz gri yazı */
+html.mel-search-page .Root__main-view [data-encore-id="tag"] {
+  background: transparent !important;
+  padding: 0 !important;
+  font: 400 12px var(--mel-font) !important;
+  color: var(--spice-subtext) !important;
+  text-transform: none !important;
+}
+/* Sonuç satırı küçük resimleri 44px, 4px köşe; sanatçılar yuvarlak */
+html.mel-search-page .Root__main-view [data-encore-id="listRow"]:not([class*="box--tinted"]) [data-testid="media"] :is(div[style*="width"], img) {
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 4px !important;
+}
+html.mel-search-page .Root__main-view [data-encore-id="listRow"]:not([class*="box--tinted"]) [data-testid="media"] > div { width: 44px !important; height: 44px !important; }
+html.mel-search-page .Root__main-view [data-encore-id="listRow"]:has([data-testid="title"] a[href^="/artist/"]) [data-testid="media"] :is(div[style*="width"], img) { border-radius: 50% !important; }
+/* Takip et düğmesi: küçük çerçeveli hap */
+html.mel-search-page .Root__main-view [data-testid="save-button"] button[data-encore-id="buttonSecondary"] {
+  min-height: 0 !important;
+  height: 24px !important;
+  padding: 0 12px !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(var(--spice-rgb-text), 0.25) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font: 500 12px var(--mel-font) !important;
+  color: var(--spice-text) !important;
+}
+html.mel-search-page .Root__main-view [data-testid="save-button"] button[data-encore-id="buttonSecondary"]:hover { border-color: rgba(var(--spice-rgb-text), 0.45) !important; transform: none !important; }
+
+/* ---------- v5.9 Albüm sayfası: sağdaki "Liste" görünüm seçicisi gizli ---------- */
+section[data-testid="album-page"] [data-testid="action-bar-row-trailing"] { display: none !important; }
+
+/* ---------- v5.10 Araç çubuğu ekranı: "Sanatçı — Albüm" (theme.js albüm adını ekler) ---------- */
+[data-testid="now-playing-widget-v2-byline"] .mel-np-album a { color: inherit !important; text-decoration: none; cursor: default; }
+[data-testid="now-playing-widget-v2-byline"] .mel-np-album a:hover { text-decoration: underline; }
+[data-testid="now-playing-widget-v2-byline"] .mel-np-sep { opacity: 0.85; }
+
+/* ===== Melodia v6: çal düğmesi hizası ve macOS pencere düğmeleri ===== */
+
+/* ---------- v6.1 Araç çubuğu: beş tuş tek dikey merkezde ----------
+   Çal/duraklat 38px, diğerleri 32px idi ve satır üste hizalıyordu; üçgen 3px aşağıda kalıyordu.
+   Hepsine aynı kutu yüksekliği, satıra ortalama; çal tuşunda ek kayma yok. */
+.player-controls__buttons,
+.player-controls__left,
+.player-controls__right {
+  align-items: center !important;
+  height: 38px !important;
+}
+.player-controls__buttons :is(
+  [data-testid="control-button-playpause"],
+  [data-testid="control-button-skip-back"],
+  [data-testid="control-button-skip-forward"]),
+.player-controls__left > button:first-child,
+.player-controls__right > button:last-child {
+  height: 38px !important;
+  margin: 0 !important;
+  top: auto !important;
+  transform: none;
+  align-self: center !important;
+  vertical-align: middle !important;
+}
+.player-controls__buttons button::before { margin: 0 !important; align-self: center !important; }
+
+/* ---------- v6.2 Kenar çubuğu üstü: pencere düğmeleri için başlık bölgesi ----------
+   Spotify trafik ışıklarını pencerenin x 20–80, y 25–39 (CSS px) aralığına koyuyor.
+   52px'lik sürüklenebilir bölge bırak; arama alanı ışıkların 15px altından başlar. */
+#Desktop_LeftSidebar_Id::before { height: 52px !important; -webkit-app-region: drag; }
+
+/* ---------- v6.3 Sol üst köşeye gelen katmanlar (tam ekran sözler, Şimdi Çalıyor vb.) ----------
+   theme.js, pencerenin sol üstünü kaplayan katmanın üst satırını .mel-tl-row ile işaretler.
+   macOS tam ekranda ışıklar gizlidir ama fare üste gidince geri gelir; boşluk her durumda kalır. */
+.mel-tl-row { padding-left: 84px !important; box-sizing: border-box !important; }
+
+/* Kenar çubuğu daraltılmışsa (ya da gizliyse) araç çubuğu ışıkların altına girmesin */
+html.mel-tl-toolbar .Root__now-playing-bar { padding-left: 84px !important; }
+
+/* ===== Melodia v7: katmanlar (tam ekran sözler, Şimdi Çalıyor) araç çubuğunun altında ===== */
+
+/* ---------- v7.1 Araç çubuğu her zaman üstte ----------
+   Spotify'ın sözler / Şimdi Çalıyor katmanı ızgarada kenar çubuğu satırından başlayıp
+   araç çubuğunun üstüne biniyordu. theme.js bu katmanları .mel-ovl ile işaretler;
+   katman yalnızca içerik satırına yerleşir, araç çubuğu tüm genişliğe yayılır. */
+html.mel-overlay .Root__top-container > .mel-ovl {
+  grid-row: main-view !important;
+}
+html.mel-overlay .Root__now-playing-bar {
+  grid-column: left-sidebar-start / right-sidebar-end !important;
+  position: relative !important;
+  z-index: 8 !important;
+}
+
+/* ---------- v7.2 Kenar çubuğu alt bilgisi yalnızca kenar çubuğu görünürken ----------
+   (ayarlar, Marketplace, bildirimler, arkadaşlar, profil) katmanın üstünde yüzmesin */
+html:is(.mel-overlay, .mel-sb-hidden) :is(.Root__globalNav, #mel-settings) { visibility: hidden !important; }
+
+/* ---------- v7.3 Katman başlığındaki düğmeler tıklanabilir ----------
+   Electron'da sürükleme bölgesi (-webkit-app-region: drag) üstteki öğeleri de yutar;
+   katmanlardaki her etkileşimli öğe açıkça "no-drag" olsun. */
+.mel-ovl :is(button, a, input, [role="button"], [role="slider"], [tabindex]),
+.mel-lyr-host :is(button, a, input, [role="button"], [role="slider"], [tabindex]),
+.Root__right-sidebar :is(button, a, input, [role="button"]),
+.Root__main-view :is(button, a, input, [role="button"]) {
+  -webkit-app-region: no-drag;
+}
+
+/* ---------- v7.4 Işık boşluğu iç ızgarada ----------
+   Boşluk çubuğun kendisine verilince iç kap ikinci bir arka plan ve 1px kayık bir alt çizgi
+   çiziyordu; boşluk artık düğme ızgarasının içinde, çizgi tek parça. */
+html.mel-tl-toolbar .Root__now-playing-bar { padding-left: 0 !important; }
+html.mel-tl-toolbar .Root__now-playing-bar :is(.main-nowPlayingBar-nowPlayingBar, div:has(> .main-nowPlayingBar-center)) {
+  padding-left: 98px !important;
+}
+
+/* ---------- v8 Albüm / çalma listesi: düğme satırı ana alanın dışına taşmasın ----------
+   Satır content-box olduğu için sol boşluk genişliğe ekleniyordu; sağdaki "çalma listesinde ara"
+   ve sıralama düğmeleri sağ panelin altına kayıyordu. */
+:is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow:not(#mel-x) {
+  box-sizing: border-box !important;
+  height: 52px !important;
+  flex-shrink: 0 !important;
+}
+
+/* ---------- v8 Sanatçı sayfası: büyük fotoğraf yeniden görünür ----------
+   Fotoğraf kaydırma alanının arkasında duruyor; kaydırma alanının düz arka planı onu örtüyordu.
+   Yalnızca sanatçı sayfasında saydam yapılır, fotoğrafın altı arka plana yumuşakça karışır. */
+.main-view-container:has(section[data-testid="artist-page"]) :is(.main-view-container__scroll-node, .main-view-container__scroll-node-child):not(#mel-x) {
+  background-color: transparent !important;
+}
+.main-view-container:has(section[data-testid="artist-page"]) .before-scroll-node [style*="background-image"] {
+  -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+}
+/* Fotoğrafın üstünde geri/ileri okları okunaklı kalsın: küçük buzlu cam zemin */
+html:has(.Root__main-view section[data-testid="artist-page"]) #mel-history .mel-hist:not(#mel-x) {
+  background-color: rgba(0, 0, 0, 0.32);
+  color: #fff;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+html:has(.Root__main-view section[data-testid="artist-page"]) #mel-history .mel-hist:disabled { opacity: 0.55; }
+
+/* ---------- v8 "Bölümlerin" kapağındaki Spotify yeşili: tema kırmızısına döndürülür ---------- */
+img[src*="/your-episodes/"]:not(#mel-x) { filter: hue-rotate(200deg) saturate(2.2) brightness(1.2); }
+
+/* ---------- v8 Sözler katmanında kaydırma çubuğu gizli (Apple'da yok; tekerlek ile kaydırma çalışır) ---------- */
+.mel-lyr-host .os-scrollbar:not(#mel-x) { opacity: 0 !important; }
+
+
+/* ---------- v8 Dar pencere: Spotify kitaplığı simge kipine geçince adlar kayboluyordu ----------
+   Kenar çubuğu tema tarafından 240px tutulur; Spotify'ın gizli ad etiketi kapağın yanına alınır. */
+.Root__nav-bar[style*="--left-sidebar-width: 72;"] .main-yourLibraryX-listItem [data-encore-id="listRow"] { position: relative !important; }
+.Root__nav-bar[style*="--left-sidebar-width: 72;"] .main-yourLibraryX-listItem span:has(> p[id^="listrow-title"]):not(#mel-x) {
+  opacity: 1 !important;
+  position: absolute !important;
+  left: 54px !important;
+  right: 10px !important;
+  top: 50% !important;
+  bottom: auto !important;
+  transform: translateY(-50%) !important;
+  width: auto !important;
+  pointer-events: none;
+  background: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+.Root__nav-bar[style*="--left-sidebar-width: 72;"] .main-yourLibraryX-listItem span:has(> p[id^="listrow-title"]) p {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block !important;
+}
+
+/* ---------- v8 Dar ana alan (pencere dar ya da sağ panel açık): albüm / çalma listesi başlığı ----------
+   theme.js ana alan 720px'ten darsa <html>'e mel-main-narrow ekler. Kapak küçülür,
+   düğme satırı başlığın altına iner ve gerekirse alt satıra kayar; hiçbir düğme sağ panelin altında kalmaz. */
+html.mel-main-narrow { --mel-cover-size: 150px; }
+html.mel-main-narrow :is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-entityHeader-headerText:not(#mel-x) {
+  padding-bottom: 0 !important;
+}
+html.mel-main-narrow :is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-entityHeader-title :is(h1, span) { font-size: 24px !important; }
+html.mel-main-narrow :is(section[data-testid="album-page"], section[data-testid="playlist-page"]) .main-actionBar-ActionBarRow:not(#mel-x) {
+  margin-top: 16px !important;
+  padding-left: 0 !important;
+  padding-bottom: 14px !important;
+  height: auto !important;
+  min-height: 30px !important;
+  flex-wrap: wrap !important;
+  row-gap: 10px !important;
+}
+
+/* ---------- v9 Kapaksız çalma listesi başlığı (ör. Spotify'ın kişisel listeleri) ----------
+   Başlıkta kapak kutusu (imageContainer) hiç yoksa düğme satırı kapak genişliği kadar içeri itilmesin. */
+section[data-testid="playlist-page"]:has(.main-entityHeader-contentWrapper):not(:has(.main-entityHeader-imageContainer)) .main-actionBar-ActionBarRow:not(#mel-x) {
+  padding-left: 0 !important;
+}
+/* ---------- v9 Şarkı satırındaki "dinlenme" rozeti Spotify'ın açık yeşilinde kalıyordu: vurgu rengine çek ---------- */
+.main-trackList-rowMainContent > div > .encore-text-body-small-bold { color: var(--mel-accent) !important; }
+
+/* ---------- v9 Doğrulanmış sanatçı rozeti Spotify'ın açık yeşilindeydi: vurgu rengi ---------- */
+svg[data-encore-id="verifiedBadge"]:not(#mel-x) { fill: var(--mel-accent) !important; color: var(--mel-accent) !important; }
+
+/* ---------- v9 Açık mod, sanatçı fotoğrafı: koyu fotoğrafın üstünde koyu yazı okunmuyordu ----------
+   Fotoğraf varsa başlık yazısı beyaz + hafif gölge, altına koyu bir geçiş; fotoğraf maskesiz tam görünür
+   (maske, altındaki gri katmanı açığa çıkarıp gri bir bant oluşturuyordu). Fotoğrafsız sanatçıya dokunulmaz. */
+.mel-light .main-view-container:has(.before-scroll-node [style*="background-image"]) .before-scroll-node [style*="background-image"] {
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+.mel-light .main-view-container:has(.before-scroll-node [style*="background-image"]) :is(.overscroll-background, [data-testid="overscroll-background"]) { background-color: transparent !important; }
+.mel-light .main-view-container:has(.before-scroll-node [style*="background-image"]) section[data-testid="artist-page"] > div > .main-entityHeader-container {
+  background-image: linear-gradient(to bottom, transparent 30%, rgba(0, 0, 0, 0.5) 100%) !important;
+}
+.mel-light .main-view-container:has(.before-scroll-node [style*="background-image"]) section[data-testid="artist-page"] .main-entityHeader-headerText :is(span, div, h1, a, p):not(#mel-x) {
+  color: #fff !important;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- v9 Açık mod, tam ekran sözler: sol üstteki liste adı koyu zemin üstünde koyu kalıyordu ----------
+   Katmanın zemini her iki modda da koyu (bulanık kapak); üst satırdaki bağlantı metni açık renge çekilir. */
+.mel-light .mel-lyr-host:not(.Root__main-view) a:not(#mel-x),
+.mel-light .mel-lyr-host:not(.Root__main-view) a:not(#mel-x) > span { color: rgba(255, 255, 255, 0.9) !important; }
+
+/* ---------- v9 Açık mod, Ayarlar: anahtar topuzu koyu, açılır menü yazısı soluktu ----------
+   Apple'daki gibi topuz beyaz + hafif gölge; açılır menü metni ana yazı renginde. */
+.mel-light label:has(> input[type="checkbox"]) > input[type="checkbox"] + span > span:not(#mel-x) {
+  background-color: #fff !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28) !important;
+}
+.mel-light select:not(#mel-x) { color: var(--spice-text) !important; }
+
+/* ---------- v9 Dar pencere: araç çubuğunun sağ grubu taşıyordu ----------
+   ~900px genişlikte sözler ve sıra düğmeleri pencerenin dışına itiliyordu.
+   Önce ses çubuğu kısalır; daha darda yalnızca hoparlör (sessiz) düğmesi kalır. */
+@media (max-width: 1100px) {
+  .Root__now-playing-bar .volume-bar:not(#mel-x) { width: 96px !important; }
+}
+@media (max-width: 980px) {
+  .Root__now-playing-bar .volume-bar:not(#mel-x) { width: 22px !important; margin: 0 4px !important; }
+  .Root__now-playing-bar .volume-bar:not(#mel-x) .volume-bar__slider-container,
+  .Root__now-playing-bar .volume-bar:not(#mel-x)::after { display: none !important; }
+}
+@media (max-width: 880px) {
+  .Root__now-playing-bar :is(.main-nowPlayingBar-nowPlayingBar, div:has(> .main-nowPlayingBar-center)):not(#mel-x) {
+    grid-template-columns: minmax(max-content, 1fr) minmax(170px, 600px) minmax(max-content, 1fr) !important;
+    column-gap: 12px !important;
+  }
+}
+/* Spotify kapsayıcıya 620px en az genişlik veriyor; dar pencerede araç çubuğu bu yüzden taşıyordu */
+.Root__now-playing-bar .main-nowPlayingBar-container:not(#mel-x) { min-width: 0 !important; }
+
+/* ===== Melodia v10: Spotify 1.3.14 uyumu ===== */
+
+/* ---------- v10 Sanatçı fotoğrafının altındaki gri bant ----------
+   1.3.14'te fotoğrafın arkasındaki gri katman sınıf adını yitirdi, yalnızca data-testid taşıyor.
+   Katman saydam yapılır; fotoğraf doğrudan sayfa zeminine karışır. */
+.main-view-container:has(section[data-testid="artist-page"]) :is(.overscroll-background, [data-testid="overscroll-background"]):not(#mel-x) {
+  background-color: transparent !important;
+}
+/* Açık renkli fotoğrafta beyaz sanatçı adı kayboluyordu: yazının arkasına yumuşak koyuluk (koyu mod) */
+html:not(.mel-light) .main-view-container:has([data-testid="background-image"]) section[data-testid="artist-page"] .main-entityHeader-container:not(#mel-x) {
+  background-image: linear-gradient(to bottom, transparent 15%, rgba(0, 0, 0, 0.5) 62%, transparent 100%) !important;
+}
+html:not(.mel-light) .main-view-container:has([data-testid="background-image"]) section[data-testid="artist-page"] .main-entityHeader-headerText {
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- v10 Kitaplık listesi: ad, kapağın ortasıyla aynı hizada ---------- */
+.main-yourLibraryX-listItem [class*="list-row__header-side"]:not([class*="header-side-flex"]) { align-self: center !important; }
+
+/* ---------- v10 Ayarlar, yakınlaştırma basamakları: gri kutular kalksın ---------- */
+.Root__main-view [role="radiogroup"][data-orientation="horizontal"] > label[data-rac]:not(#mel-x),
+.Root__main-view [role="radiogroup"][data-orientation="horizontal"] > label[data-rac] > div:not(#mel-x) {
+  background-color: transparent !important;
+}
+
+/* ---------- v10 Sanatçı fotoğrafı: geçiş, listenin başladığı çizgide tamamlansın ----------
+   Fotoğraf 400px, başlık ise yaklaşık 310px sonra bitiyor; eski geçiş yarıda kesilip düz bir çizgi bırakıyordu. */
+html:not(.mel-light) .main-view-container:has(section[data-testid="artist-page"]) .before-scroll-node [style*="background-image"] {
+  -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent 76%);
+  mask-image: linear-gradient(to bottom, #000 30%, transparent 76%);
+}
+
+/* ---------- v10 Aşağı kaydırınca çıkan üst çubuk: "Çal" düğmesi geri/ileri oklarının altında kalıyordu ---------- */
+.Root__main-view .main-topBar-container .main-topBar-topbarContent:not(#mel-x) { padding-left: 62px !important; }

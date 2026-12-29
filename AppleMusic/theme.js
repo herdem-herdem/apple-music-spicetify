@@ -1,4 +1,4 @@
-// Melodia — Apple Music düzenine yakın Spicetify teması (yardımcı betik)
+// Apple Music Spicetify — Apple Music düzenine yakın Spicetify teması (yardımcı betik)
 // Görevleri:
 //  * Çalma/duraklatma, karıştırma, tekrar ve sessiz durumunu <html> üzerine yazar,
 //    böylece CSS doğru özgün simgeyi gösterir.
@@ -14,16 +14,16 @@
 //  * (v5) Araç çubuğu ekranının ikinci satırına albüm adını ekler ("Sanatçı — Albüm").
 //  * (v5) Tam ekran sözlerde kaydırıcıyı ve sağ üst düğmeleri işaretler (CSS soldurma ve buzlu düğmeler).
 // Her şey savunmacı yazıldı: bir öğe bulunamazsa sessizce bekler, hiçbir zaman hata fırlatmaz.
-(function melodia() {
+(function appleMusicSpicetify() {
   const S = window.Spicetify;
   if (!S || !S.Player || !S.Player.addEventListener || !S.Player.getRepeat || !S.Platform || !document.body) {
-    setTimeout(melodia, 300);
+    setTimeout(appleMusicSpicetify, 300);
     return;
   }
 
   const root = document.documentElement;
   const safe = (fn) => function () {
-    try { return fn.apply(this, arguments); } catch (e) { /* Melodia: sessizce geç */ }
+    try { return fn.apply(this, arguments); } catch (e) { /* Apple Music Spicetify: sessizce geç */ }
   };
   const $ = (sel, el) => { try { return (el || document).querySelector(sel); } catch (e) { return null; } };
   const $$ = (sel, el) => { try { return Array.from((el || document).querySelectorAll(sel)); } catch (e) { return []; } };

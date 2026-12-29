@@ -19,7 +19,7 @@
   --mel-i-chevron: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath stroke=%22black%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22 d=%22M9 5.5 15.5 12 9 18.5%22/%3E%3C/svg%3E");
 }
 /* =====================================================================
-   Melodia — Apple Music masaüstü düzenine yakın bir Spicetify teması
+   Apple Music Spicetify — Apple Music masaüstü düzenine yakın bir Spicetify teması
    Tüm CSS ve simgeler bu tema için özgün olarak çizildi.
    Marka logosu, SF Symbols dosyası veya yazı tipi dosyası içermez;
    yazı tipi olarak işletim sisteminin kendi yazı tipi kullanılır.
@@ -1595,7 +1595,7 @@ input:checked + span[class*="Toggle"] { background-color: #34c759 !important; }
   --mel-i-shuffle: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cg stroke=%22black%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 fill=%22none%22%3E%3Cpath d=%22M3 7.5h2.8c2 0 3.2.9 4.3 2.6l2.4 3.8c1.1 1.7 2.3 2.6 4.3 2.6H20%22/%3E%3Cpath d=%22M3 16.5h2.8c1.3 0 2.3-.4 3.1-1.2%22/%3E%3Cpath d=%22M13.6 8.7c.8-.8 1.8-1.2 3.1-1.2H20%22/%3E%3Cpath d=%22M17.6 5 20.1 7.5 17.6 10%22/%3E%3Cpath d=%22M17.6 14 20.1 16.5 17.6 19%22/%3E%3C/g%3E%3C/svg%3E");
 }
 
-/* ===== Melodia v4: Apple Music düzeni (Spotify 1.3.13 üzerinde canlı denendi) ===== */
+/* ===== Apple Music Spicetify v4: Apple Music düzeni (Spotify 1.3.13 üzerinde canlı denendi) ===== */
 
 /* ---------- v4.1 Simge eşlemeleri: favori artık yıldız ---------- */
 :root {
@@ -2351,7 +2351,7 @@ html.mel-cinema :is(.Root__globalNav, #mel-settings) { visibility: hidden !impor
 #Desktop_LeftSidebar_Id .main-yourLibraryX-listItem :has(> img), 
 #Desktop_LeftSidebar_Id .main-yourLibraryX-listItem img { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12) !important; }
 
-/* ===== Melodia v5: hizalama düzeltmeleri ve daha çok Apple Music ===== */
+/* ===== Apple Music Spicetify v5: hizalama düzeltmeleri ve daha çok Apple Music ===== */
 :root {
   /* Klasör simgesi (tema için çizildi) */
   --mel-i-folder: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath stroke=%22black%22 stroke-width=%221.8%22 stroke-linejoin=%22round%22 fill=%22none%22 d=%22M3.6 7.2c0-1 .8-1.8 1.8-1.8h4l2 2.2h7.2c1 0 1.8.8 1.8 1.8v8.2c0 1-.8 1.8-1.8 1.8H5.4c-1 0-1.8-.8-1.8-1.8z%22/%3E%3C/svg%3E");
@@ -2678,7 +2678,7 @@ section[data-testid="album-page"] [data-testid="action-bar-row-trailing"] { disp
 [data-testid="now-playing-widget-v2-byline"] .mel-np-album a:hover { text-decoration: underline; }
 [data-testid="now-playing-widget-v2-byline"] .mel-np-sep { opacity: 0.85; }
 
-/* ===== Melodia v6: çal düğmesi hizası ve macOS pencere düğmeleri ===== */
+/* ===== Apple Music Spicetify v6: çal düğmesi hizası ve macOS pencere düğmeleri ===== */
 
 /* ---------- v6.1 Araç çubuğu: beş tuş tek dikey merkezde ----------
    Çal/duraklat 38px, diğerleri 32px idi ve satır üste hizalıyordu; üçgen 3px aşağıda kalıyordu.
@@ -2717,7 +2717,7 @@ section[data-testid="album-page"] [data-testid="action-bar-row-trailing"] { disp
 /* Kenar çubuğu daraltılmışsa (ya da gizliyse) araç çubuğu ışıkların altına girmesin */
 html.mel-tl-toolbar .Root__now-playing-bar { padding-left: 84px !important; }
 
-/* ===== Melodia v7: katmanlar (tam ekran sözler, Şimdi Çalıyor) araç çubuğunun altında ===== */
+/* ===== Apple Music Spicetify v7: katmanlar (tam ekran sözler, Şimdi Çalıyor) araç çubuğunun altında ===== */
 
 /* ---------- v7.1 Araç çubuğu her zaman üstte ----------
    Spotify'ın sözler / Şimdi Çalıyor katmanı ızgarada kenar çubuğu satırından başlayıp
@@ -2888,7 +2888,7 @@ svg[data-encore-id="verifiedBadge"]:not(#mel-x) { fill: var(--mel-accent) !impor
 /* Spotify kapsayıcıya 620px en az genişlik veriyor; dar pencerede araç çubuğu bu yüzden taşıyordu */
 .Root__now-playing-bar .main-nowPlayingBar-container:not(#mel-x) { min-width: 0 !important; }
 
-/* ===== Melodia v10: Spotify 1.3.14 uyumu ===== */
+/* ===== Apple Music Spicetify v10: Spotify 1.3.14 uyumu ===== */
 
 /* ---------- v10 Sanatçı fotoğrafının altındaki gri bant ----------
    1.3.14'te fotoğrafın arkasındaki gri katman sınıf adını yitirdi, yalnızca data-testid taşıyor.

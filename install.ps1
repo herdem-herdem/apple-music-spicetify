@@ -1,4 +1,4 @@
-# Melodia installer (Windows). No administrator rights needed.
+# Apple Music Spicetify installer (Windows). No administrator rights needed.
 #   powershell -ExecutionPolicy Bypass -File .\install.ps1
 #   Light scheme:  $env:SCHEME = 'light'   before running
 #   Dry run:       $env:DRY_RUN = '1'      before running (only prints actions)
@@ -6,7 +6,7 @@ $ErrorActionPreference = 'Stop'
 
 $Scheme = if ($env:SCHEME) { $env:SCHEME } else { 'dark' }
 $DryRun = $env:DRY_RUN -eq '1'
-$Src = Join-Path $PSScriptRoot 'Melodia'
+$Src = Join-Path $PSScriptRoot 'AppleMusic'
 $Files = 'color.ini', 'user.css', 'theme.js'
 
 function Stop-Install([string]$Message) {
@@ -30,8 +30,16 @@ $UserData = "$(spicetify path userdata)".Trim()
 if ($LASTEXITCODE -ne 0 -or -not $UserData -or -not (Test-Path -LiteralPath $UserData -PathType Container)) {
     Stop-Install "Spicetify folder not found: $UserData"
 }
-$Dest = Join-Path (Join-Path $UserData 'Themes') 'Melodia'
-$Backup = Join-Path $UserData ('Melodia-backup-' + (Get-Date -Format 'yyyyMMdd-HHmmss'))
+$Dest = Join-Path (Join-Path $UserData 'Themes') 'AppleMusic'
+$Old = Join-Path (Join-Path $UserData 'Themes') 'Melodia'  # name used by earlier versions
+$Backup = Join-Path $UserData ('AppleMusic-backup-' + (Get-Date -Format 'yyyyMMdd-HHmmss'))
+
+function Show-OldThemeNote {
+    if (Test-Path -LiteralPath $Old -PathType Container) {
+        Write-Host "Note: this theme used to be called Melodia. The old copy was left in place: $Old"
+        Write-Host 'You can delete that folder if you no longer need it.'
+    }
+}
 
 function Copy-ThemeFile([string]$From, [string]$ToDir) {
     if ($DryRun) {
@@ -54,13 +62,14 @@ foreach ($f in $Files) {
     Copy-ThemeFile $new $Dest
 }
 
-$ConfigArgs = 'config', 'current_theme', 'Melodia', 'color_scheme', $Scheme,
+$ConfigArgs = 'config', 'current_theme', 'AppleMusic', 'color_scheme', $Scheme,
     'inject_css', '1', 'replace_colors', '1', 'inject_theme_js', '1'
 
 if ($DryRun) {
     Write-Host "[dry run] spicetify $($ConfigArgs -join ' ')"
     Write-Host '[dry run] spicetify apply'
     Write-Host 'Dry run finished, nothing was changed.'
+    Show-OldThemeNote
     exit 0
 }
 
@@ -75,4 +84,5 @@ if ($LASTEXITCODE -ne 0) {
     exit 1
 }
 
-Write-Host "Melodia ($Scheme) is installed."
+Write-Host "Apple Music Spicetify ($Scheme) is installed."
+Show-OldThemeNote

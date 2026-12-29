@@ -1,4 +1,4 @@
-# Melodia
+# Apple Music Spicetify
 
 [Türkçe](#türkçe) · [English](#english)
 
@@ -39,11 +39,11 @@ Hiçbir şeyi değiştirmeden ne yapılacağını görmek için macOS / Linux'ta
 ### Elle kurulum
 
 1. `spicetify path userdata` komutunun gösterdiği klasörü aç.
-2. `Melodia` klasörünü oradaki `Themes` klasörüne kopyala.
+2. `AppleMusic` klasörünü oradaki `Themes` klasörüne kopyala.
 3. Şunları çalıştır:
 
 ```bash
-spicetify config current_theme Melodia color_scheme dark inject_css 1 replace_colors 1 inject_theme_js 1
+spicetify config current_theme AppleMusic color_scheme dark inject_css 1 replace_colors 1 inject_theme_js 1
 spicetify apply
 ```
 
@@ -86,7 +86,7 @@ spicetify restore
 
 ### Not
 
-Bu resmi olmayan bir hayran projesidir. Apple veya Spotify ile bağlantısı yoktur. Simgeler bu tema için çizildi; Apple'a ait logo, yazı tipi veya görsel içermez. Lisans: [MIT](LICENSE).
+Bu, resmi olmayan bir hayran temasıdır. Apple veya Spotify ile bağlantısı yoktur; bu şirketler tarafından onaylanmamış veya desteklenmemiştir. "Apple Music", Apple Inc. şirketinin ticari markasıdır; burada yalnızca temanın tarzını anlatmak için kullanılır. Apple'a ait logo, yazı tipi veya görsel içermez; simgeler özgündür ve bu tema için çizildi. Lisans: [MIT](LICENSE).
 
 ---
 
@@ -127,11 +127,11 @@ To see what would happen without changing anything, use `DRY_RUN=1 ./install.sh`
 ### Manual install
 
 1. Open the folder printed by `spicetify path userdata`.
-2. Copy the `Melodia` folder into the `Themes` folder there.
+2. Copy the `AppleMusic` folder into the `Themes` folder there.
 3. Run:
 
 ```bash
-spicetify config current_theme Melodia color_scheme dark inject_css 1 replace_colors 1 inject_theme_js 1
+spicetify config current_theme AppleMusic color_scheme dark inject_css 1 replace_colors 1 inject_theme_js 1
 spicetify apply
 ```
 
@@ -174,4 +174,4 @@ spicetify restore
 
 ### Disclaimer
 
-This is an unofficial fan project, not affiliated with Apple or Spotify. The icons were drawn for this theme; it contains no Apple logos, fonts or assets. License: [MIT](LICENSE).
+This is an unofficial fan theme. It is not affiliated with, endorsed by or sponsored by Apple or Spotify. "Apple Music" is a trademark of Apple Inc. and is used here only to describe the style of the theme. No Apple logos, fonts or assets are included; the icons are original and were drawn for this theme. License: [MIT](LICENSE).
